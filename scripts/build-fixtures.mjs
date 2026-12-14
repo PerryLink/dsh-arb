@@ -209,7 +209,13 @@ const faultsDoc = {
 if (CHECK) {
   const existingTasks = JSON.parse(readFileSync(join(ARB_ROOT, 'tasks.json'), 'utf8'))
   const existingFaults = JSON.parse(readFileSync(join(ARB_ROOT, 'faults.json'), 'utf8'))
-  const ok = canonicalJson(existingTasks) === canonicalJson(tasksDoc) && canonicalJson(existingFaults) === canonicalJson(faultsDoc)
+  // Node/Python patch versions are environment metadata, not deterministic fixture content.
+  const withoutRuntime = (doc) => {
+    const copy = JSON.parse(JSON.stringify(doc))
+    delete copy.runtime
+    return copy
+  }
+  const ok = canonicalJson(withoutRuntime(existingTasks)) === canonicalJson(withoutRuntime(tasksDoc)) && canonicalJson(existingFaults) === canonicalJson(faultsDoc)
   console.log(ok ? 'OK: fixtures, solutions, tasks.json and faults.json are up to date.' : 'MISMATCH: run node scripts/build-fixtures.mjs to rebuild.')
   process.exit(ok ? 0 : 1)
 }

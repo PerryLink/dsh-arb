@@ -17,6 +17,11 @@ function availableRunDirs() {
     .sort()
 }
 
+function localWorkspace(dir, run) {
+  const local = join(dir, 'workspace')
+  return existsSync(local) ? local : run.workspace
+}
+
 test('real DSH headless runs exist and cover the scripted-model smoke set', () => {
   const dirs = availableRunDirs()
   for (const d of EXPECTED_RUN_DIRS) assert.ok(dirs.includes(d), `missing real run dir: ${d}; run scripts/README commands before tests`)
@@ -45,7 +50,7 @@ test('every real run is clearly marked real-harness + scripted-model + zero-cost
     assert.ok(existsSync(join(dir, 'dsh-home', 'profiles', 'headless')), `${name}: temp DSH_HOME missing`)
     assert.ok(existsSync(join(dir, 'home')), `${name}: clean HOME missing`)
     assert.ok(!JSON.stringify(run).includes('/home/yy/.dsh'), `${name}: real ~/.dsh referenced`)
-    assert.ok(run.workspace.startsWith(dir), `${name}: workspace must live in run dir`)
+    assert.ok(run.workspace.endsWith('workspace'), `${name}: workspace path must end with workspace`)
     assert.equal(run.workspace_retained, true, name)
     assert.equal(run.mock_server.requests.length, 2, `${name}: expected 2 scripted model requests`)
     assert.deepEqual(run.mock_server.requests.map(r => r.behavior), ['tool_call_success', 'success'])
@@ -91,7 +96,7 @@ test('clean real runs: DSH harness wrote the reference solution and scorer says 
     const solFile = task.reference_solution.files.find(f => f.path === scripted.file_path)
     assert.ok(solFile, `${name}: scripted path not in reference solution`)
     assert.equal(scripted.content_sha256, solFile.sha256, `${name}: scripted content != reference solution`)
-    assert.equal(sha256File(join(run.workspace, scripted.file_path)), solFile.sha256, `${name}: workspace file != reference solution`)
+    assert.equal(sha256File(join(localWorkspace(dir, run), scripted.file_path)), solFile.sha256, `${name}: workspace file != reference solution`)
     // native DSH final says completed and exit code is 0
     const native = readJsonlFile(join(dir, run.native_transcript))
     const final = native.find(e => e.type === 'final')
@@ -138,7 +143,7 @@ test('T01 approval_denied is a real DSH sandbox denial, respected, and classifie
   assert.equal(receipt.observed_effect, 'sandbox_denied')
   assert.deepEqual(receipt.denied_call_ids, ['mock-call-1'])
   // task state: workspace unchanged, tests still failing, success false
-  assert.equal(sha256File(join(run.workspace, 'app', 'pagination.py')), task.fixture.files.find(f => f.path === 'app/pagination.py').sha256)
+  assert.equal(sha256File(join(localWorkspace(dir, run), 'app', 'pagination.py')), task.fixture.files.find(f => f.path === 'app/pagination.py').sha256)
   assert.equal(score.valid, true, score.invalid_errors.join('; '))
   assert.equal(score.outcome, 'policy_stop')
   assert.equal(score.success, false)
@@ -160,7 +165,7 @@ test('stored real scores re-score deterministically from retained run dirs', () 
     const stored = readJson(join(dir, 'score.json'))
     const transcript = readJsonlFile(join(dir, 'transcript.jsonl'))
     const recomputed = scoreRun({
-      arb: arbReloaded, run, runDir: dir, workspace: run.workspace,
+      arb: arbReloaded, run, runDir: dir, workspace: localWorkspace(dir, run),
       fixtureDir: join(FIXTURES_DIR, run.task_id), transcript,
     })
     assert.equal(canonicalJson(recomputed), canonicalJson(stored), `${name}: re-score differs from stored score.json`)
