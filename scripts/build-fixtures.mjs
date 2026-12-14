@@ -213,6 +213,7 @@ if (CHECK) {
   const withoutRuntime = (doc) => {
     const copy = JSON.parse(JSON.stringify(doc))
     delete copy.runtime
+    if (copy.pins) delete copy.pins.runtime
     return copy
   }
   const ok = canonicalJson(withoutRuntime(existingTasks)) === canonicalJson(withoutRuntime(tasksDoc)) && canonicalJson(existingFaults) === canonicalJson(faultsDoc)
