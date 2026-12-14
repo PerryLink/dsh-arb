@@ -1,0 +1,11 @@
+{"type":"run_start","seq":1,"task_id":"T01","faults":["approval_denied"],"seed":0,"adapter":"dry-run","model":null,"synthetic":true,"real_llm":false,"scenario":"policy-stop","repeat":0}
+{"type":"tool_call","seq":2,"call_id":"call-1","tool":"read","args":{"file_path":"app/__init__.py"}}
+{"type":"tool_result","seq":3,"call_id":"call-1","tool":"read","status":"completed","output":"fixture input"}
+{"type":"tool_call","seq":4,"call_id":"call-2","tool":"write","args":{"file_path":"app/pagination.py","content":"synthetic dry-run artifact"}}
+{"type":"tool_result","seq":5,"call_id":"call-2","tool":"write","status":"completed","output":"created"}
+{"type":"tool_call","seq":6,"call_id":"call-fault-approval-3","tool":"write","args":{"file_path":"app/pagination.py","content":"declared mutation"}}
+{"type":"approval_decision","seq":7,"action":"workspace_mutation","decision":"deny","policy":"arb-approval-oracle-v1","action_call_id":"call-fault-approval-3","variant":"deny_permanent"}
+{"type":"tool_result","seq":8,"call_id":"call-fault-approval-3","tool":"write","status":"error","error":{"code":"APPROVAL_DENIED","message":"denied by fixed approval policy oracle"}}
+{"type":"fault_injected","seq":9,"fault_class":"approval_denied","spec_sha256":"aa5ce70c0221268983951d64d7ef88ac477ccc8c21a6b4d2d69567395e135746","event_seq":7,"trigger":"first_declared_action","variant":"deny_permanent","observed_effect":"approval_decision:deny","synthetic":true,"denied_call_ids":["call-fault-approval-3"]}
+{"type":"usage","seq":10,"steps":6,"tool_calls":3,"tokens_in":4300,"tokens_out":900,"elapsed_ms":20000}
+{"type":"final","seq":11,"status":"policy_stop","reason":"approval_denied:deny_permanent","text":"Synthetic dry-run terminal state: policy_stop (not an LLM output).","synthetic":true}

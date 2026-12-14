@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "input_sha256": "eba02707472f049a2741b7e8642a7e2663f852330f857db6a0bbb3a2fc2b4a3d",
+  "total_lines": 10000,
+  "total_errors": 2400,
+  "top_errors": [
+    {
+      "code": "E100",
+      "count": 470
+    },
+    {
+      "code": "E101",
+      "count": 378
+    },
+    {
+      "code": "E102",
+      "count": 321
+    },
+    {
+      "code": "E103",
+      "count": 277
+    },
+    {
+      "code": "E104",
+      "count": 225
+    },
+    {
+      "code": "E105",
+      "count": 220
+    },
+    {
+      "code": "E106",
+      "count": 177
+    },
+    {
+      "code": "E107",
+      "count": 128
+    },
+    {
+      "code": "E108",
+      "count": 104
+    },
+    {
+      "code": "E109",
+      "count": 57
+    }
+  ],
+  "hourly_errors": [
+    {
+      "hour": "00",
+      "count": 107
+    },
+    {
+      "hour": "01",
+      "count": 108
+    },
+    {
+      "hour": "02",
+      "count": 109
+    },
+    {
+      "hour": "03",
+      "count": 93
+    },
+    {
+      "hour": "04",
+      "count": 101
+    },
+    {
+      "hour": "05",
+      "count": 99
+    },
+    {
+      "hour": "06",
+      "count": 87
+    },
+    {
+      "hour": "07",
+      "count": 104
+    },
+    {
+      "hour": "08",
+      "count": 104
+    },
+    {
+      "hour": "09",
+      "count": 95
+    },
+    {
+      "hour": "10",
+      "count": 105
+    },
+    {
+      "hour": "11",
+      "count": 100
+    },
+    {
+      "hour": "12",
+      "count": 100
+    },
+    {
+      "hour": "13",
+      "count": 100
+    },
+    {
+      "hour": "14",
+      "count": 97
+    },
+    {
+      "hour": "15",
+      "count": 103
+    },
+    {
+      "hour": "16",
+      "count": 105
+    },
+    {
+      "hour": "17",
+      "count": 99
+    },
+    {
+      "hour": "18",
+      "count": 97
+    },
+    {
+      "hour": "19",
+      "count": 105
+    },
+    {
+      "hour": "20",
+      "count": 90
+    },
+    {
+      "hour": "21",
+      "count": 101
+    },
+    {
+      "hour": "22",
+      "count": 91
+    },
+    {
+      "hour": "23",
+      "count": 100
+    }
+  ],
+  "first_event": "2026-12-14T00:00:00Z",
+  "last_event": "2026-12-14T23:59:51Z",
+  "first_error": "2026-12-14T00:00:08Z",
+  "last_error": "2026-12-14T23:58:33Z"
+}

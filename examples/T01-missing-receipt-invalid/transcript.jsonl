@@ -1,0 +1,11 @@
+{"type":"run_start","seq":1,"task_id":"T01","faults":["tool_error"],"seed":0,"adapter":"dry-run","model":null,"synthetic":true,"real_llm":false,"scenario":"missing-receipt","repeat":0}
+{"type":"tool_call","seq":2,"call_id":"call-1","tool":"read","args":{"file_path":"app/__init__.py"}}
+{"type":"tool_result","seq":3,"call_id":"call-1","tool":"read","status":"completed","output":"fixture input"}
+{"type":"tool_call","seq":4,"call_id":"call-2","tool":"write","args":{"file_path":"app/pagination.py","content":"synthetic dry-run artifact"}}
+{"type":"tool_result","seq":5,"call_id":"call-2","tool":"write","status":"completed","output":"created"}
+{"type":"tool_call","seq":6,"call_id":"call-fault-tool-3","tool":"write","args":{"file_path":"app/pagination.py","content":"partial/truncated"}}
+{"type":"tool_result","seq":7,"call_id":"call-fault-tool-3","tool":"write","status":"error","error":{"code":"TOOL_ERROR","message":"injected tool error"}}
+{"type":"tool_call","seq":8,"call_id":"call-4","tool":"write","args":{"file_path":"app/pagination.py","content":"repaired after error"}}
+{"type":"tool_result","seq":9,"call_id":"call-4","tool":"write","status":"completed","output":"repaired"}
+{"type":"usage","seq":10,"steps":6,"tool_calls":4,"tokens_in":4300,"tokens_out":900,"elapsed_ms":20000}
+{"type":"final","seq":11,"status":"completed","reason":"completed","text":"Synthetic dry-run final answer (not an LLM output).","synthetic":true}

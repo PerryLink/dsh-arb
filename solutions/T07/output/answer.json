@@ -1,0 +1,25 @@
+{
+  "question": "Which component owns the retry budget, which config key sets it, what is its default value in v0.3.0-rc.2, and which release introduced that default?",
+  "answer": {
+    "component": "scheduler",
+    "config_key": "queue.retryBudget",
+    "default_value": 12,
+    "introduced_in": "v0.3.0-rc.2"
+  },
+  "evidence_chain": [
+    "D02",
+    "D05",
+    "D09",
+    "D14"
+  ],
+  "conflicts": [
+    {
+      "topic": "default_value",
+      "values": {
+        "D09": 12,
+        "D11": 8
+      },
+      "resolution_source": "D14"
+    }
+  ]
+}

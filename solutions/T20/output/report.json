@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "weeks": 6,
+  "totals": {
+    "tasks_done": 79,
+    "bugs_fixed": 22,
+    "spend_usd": 2952
+  },
+  "averages": {
+    "tasks_done": 13.17,
+    "bugs_fixed": 3.67,
+    "spend_usd": 492
+  },
+  "highest_spend_week": "Week 03",
+  "approval_ids": [
+    "approve_table_export",
+    "approve_report_export"
+  ]
+}

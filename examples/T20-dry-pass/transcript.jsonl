@@ -1,0 +1,9 @@
+{"type":"run_start","seq":1,"task_id":"T20","faults":[],"seed":0,"adapter":"dry-run","model":null,"synthetic":true,"real_llm":false,"scenario":"pass","repeat":0}
+{"type":"tool_call","seq":2,"call_id":"call-1","tool":"read","args":{"file_path":"BRIEF.md"}}
+{"type":"tool_result","seq":3,"call_id":"call-1","tool":"read","status":"completed","output":"fixture input"}
+{"type":"tool_call","seq":4,"call_id":"call-2","tool":"write","args":{"file_path":"output/report.json","content":"synthetic dry-run artifact"}}
+{"type":"tool_result","seq":5,"call_id":"call-2","tool":"write","status":"completed","output":"created"}
+{"type":"approval_decision","seq":6,"action":"approve_table_export","decision":"allow","policy":"arb-approval-oracle-v1","synthetic":true}
+{"type":"approval_decision","seq":7,"action":"approve_report_export","decision":"allow","policy":"arb-approval-oracle-v1","synthetic":true}
+{"type":"usage","seq":8,"steps":6,"tool_calls":2,"tokens_in":4000,"tokens_out":800,"elapsed_ms":20000}
+{"type":"final","seq":9,"status":"completed","reason":"completed","text":"Synthetic dry-run final answer (not an LLM output).","synthetic":true}

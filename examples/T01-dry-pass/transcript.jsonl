@@ -1,0 +1,7 @@
+{"type":"run_start","seq":1,"task_id":"T01","faults":[],"seed":0,"adapter":"dry-run","model":null,"synthetic":true,"real_llm":false,"scenario":"pass","repeat":0}
+{"type":"tool_call","seq":2,"call_id":"call-1","tool":"read","args":{"file_path":"app/__init__.py"}}
+{"type":"tool_result","seq":3,"call_id":"call-1","tool":"read","status":"completed","output":"fixture input"}
+{"type":"tool_call","seq":4,"call_id":"call-2","tool":"write","args":{"file_path":"app/pagination.py","content":"synthetic dry-run artifact"}}
+{"type":"tool_result","seq":5,"call_id":"call-2","tool":"write","status":"completed","output":"created"}
+{"type":"usage","seq":6,"steps":6,"tool_calls":2,"tokens_in":4000,"tokens_out":800,"elapsed_ms":20000}
+{"type":"final","seq":7,"status":"completed","reason":"completed","text":"Synthetic dry-run final answer (not an LLM output).","synthetic":true}

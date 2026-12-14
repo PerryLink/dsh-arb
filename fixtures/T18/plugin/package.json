@@ -1,0 +1,14 @@
+{
+  "name": "@arb/csv-query",
+  "version": "0.1.0",
+  "description": "Aggregate rows in a CSV file (ARB mock-host plugin)",
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {},
+  "dsh": {
+    "arbMockHost": "0.1",
+    "permissions": [
+      "fs:read"
+    ]
+  }
+}

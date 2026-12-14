@@ -1,0 +1,8 @@
+{
+  "name": "arb-sqlite-task",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/db.test.mjs"
+  }
+}

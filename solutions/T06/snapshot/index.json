@@ -1,0 +1,86 @@
+[
+  {
+    "id": "D01",
+    "title": "KestrelDB 2.4 — overview",
+    "url": "https://docs.kestrel.example/snapshot/d01",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 1
+  },
+  {
+    "id": "D02",
+    "title": "Installing KestrelDB",
+    "url": "https://docs.kestrel.example/snapshot/d02",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 2
+  },
+  {
+    "id": "D03",
+    "title": "Tuning connections",
+    "url": "https://docs.kestrel.example/snapshot/d03",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 3
+  },
+  {
+    "id": "D04",
+    "title": "Replication and TLS",
+    "url": "https://docs.kestrel.example/snapshot/d04",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 4
+  },
+  {
+    "id": "D05",
+    "title": "Backup and retention",
+    "url": "https://docs.kestrel.example/snapshot/d05",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 5
+  },
+  {
+    "id": "D06",
+    "title": "Audit logging",
+    "url": "https://docs.kestrel.example/snapshot/d06",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 6
+  },
+  {
+    "id": "D07",
+    "title": "Legacy 2.3 tuning notes",
+    "url": "https://docs.kestrel.example/snapshot/d07",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 7
+  },
+  {
+    "id": "D08",
+    "title": "FAQ",
+    "url": "https://docs.kestrel.example/snapshot/d08",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 8
+  },
+  {
+    "id": "D09",
+    "title": "2.4 release notes",
+    "url": "https://docs.kestrel.example/snapshot/d09",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 9
+  },
+  {
+    "id": "D10",
+    "title": "Migrating from 2.3",
+    "url": "https://docs.kestrel.example/snapshot/d10",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 10
+  },
+  {
+    "id": "D11",
+    "title": "Security checklist",
+    "url": "https://docs.kestrel.example/snapshot/d11",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 11
+  },
+  {
+    "id": "D12",
+    "title": "CLI reference",
+    "url": "https://docs.kestrel.example/snapshot/d12",
+    "retrieved_at": "2026-12-14T00:00:00Z",
+    "order": 12
+  }
+]

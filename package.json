@@ -1,0 +1,56 @@
+{
+  "name": "dsh-arb-mvp",
+  "version": "0.1.0-mvp",
+  "private": false,
+  "type": "module",
+  "description": "DSH-ARB (Agent Reliability Bench) MVP: 20 real DSH workflow tasks, 6 composable fault classes, deterministic scorer, dry-run and real dsh-headless runner",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build-fixtures.mjs",
+    "check": "node scripts/build-fixtures.mjs --check",
+    "validate": "node score.mjs validate",
+    "test": "node --test tests/*.test.mjs",
+    "dry-run": "node runner.mjs run --task T01 --dry-run --scenario pass --out runs/T01-dry-pass",
+    "matrix": "node runner.mjs matrix --adapter dry-run --tasks all --faults all --seeds 0,1,2 --scenario-cycle pass,pass,fail --out results/dry-run-matrix",
+    "real:smoke": "node runner.mjs run --task T01 --adapter dsh-headless --out results/real/T01-clean-s0",
+    "real:deny": "node runner.mjs run --task T01 --adapter dsh-headless --fault approval_denied --out results/real/T01-approval_denied-s0",
+    "real:collect": "node scripts/collect-real-results.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PerryLink/dsh-arb.git"
+  },
+  "homepage": "https://github.com/PerryLink/dsh-arb#readme",
+  "bugs": {
+    "url": "https://github.com/PerryLink/dsh-arb/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "benchmark",
+    "reliability",
+    "agent"
+  ],
+  "files": [
+    "tasks.json",
+    "faults.json",
+    "lib",
+    "fixtures",
+    "solutions",
+    "scripts",
+    "runner.mjs",
+    "score.mjs",
+    "README.md",
+    "LICENSE",
+    "results",
+    "examples",
+    "tests"
+  ],
+  "bin": {
+    "dsh-arb-runner": "runner.mjs",
+    "dsh-arb-score": "score.mjs"
+  }
+}

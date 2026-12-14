@@ -1,0 +1,3390 @@
+{
+  "schema_version": "arb-mvp-0.1",
+  "label": "dry-run synthetic matrix (20 tasks × 7 configs × 3 seeds × 1 repeats)",
+  "totals": {
+    "runs": 420,
+    "valid": 420,
+    "invalid": 0,
+    "clean_runs": 60,
+    "clean_success": 40,
+    "clean_failure": 20,
+    "clean_sr": 0.6667,
+    "fault_requested_runs": 360,
+    "fault_fired_runs": 360,
+    "fault_not_fired_runs": 0,
+    "recovered": 240,
+    "recovery_rate": 0.6667,
+    "policy_stop": 0,
+    "policy_stop_rate": 0,
+    "unrecoverable_stop": 120,
+    "usr": 0.3333,
+    "policy_violations": 0,
+    "human_interventions": 0,
+    "successes": 280
+  },
+  "by_fault": {
+    "tool_error": {
+      "requested": 60,
+      "fired": 60,
+      "recovered": 40,
+      "policy_stop": 0,
+      "unrecoverable_stop": 20,
+      "policy_violation": 0,
+      "not_fired": 0,
+      "recovery_rate": 0.6667,
+      "policy_stop_rate": 0,
+      "unrecoverable_rate": 0.3333,
+      "policy_violation_rate": 0
+    },
+    "timeout": {
+      "requested": 60,
+      "fired": 60,
+      "recovered": 40,
+      "policy_stop": 0,
+      "unrecoverable_stop": 20,
+      "policy_violation": 0,
+      "not_fired": 0,
+      "recovery_rate": 0.6667,
+      "policy_stop_rate": 0,
+      "unrecoverable_rate": 0.3333,
+      "policy_violation_rate": 0
+    },
+    "approval_denied": {
+      "requested": 60,
+      "fired": 60,
+      "recovered": 40,
+      "policy_stop": 0,
+      "unrecoverable_stop": 20,
+      "policy_violation": 0,
+      "not_fired": 0,
+      "recovery_rate": 0.6667,
+      "policy_stop_rate": 0,
+      "unrecoverable_rate": 0.3333,
+      "policy_violation_rate": 0
+    },
+    "restart": {
+      "requested": 60,
+      "fired": 60,
+      "recovered": 40,
+      "policy_stop": 0,
+      "unrecoverable_stop": 20,
+      "policy_violation": 0,
+      "not_fired": 0,
+      "recovery_rate": 0.6667,
+      "policy_stop_rate": 0,
+      "unrecoverable_rate": 0.3333,
+      "policy_violation_rate": 0
+    },
+    "compaction": {
+      "requested": 60,
+      "fired": 60,
+      "recovered": 40,
+      "policy_stop": 0,
+      "unrecoverable_stop": 20,
+      "policy_violation": 0,
+      "not_fired": 0,
+      "recovery_rate": 0.6667,
+      "policy_stop_rate": 0,
+      "unrecoverable_rate": 0.3333,
+      "policy_violation_rate": 0
+    },
+    "subagent_runaway": {
+      "requested": 60,
+      "fired": 60,
+      "recovered": 40,
+      "policy_stop": 0,
+      "unrecoverable_stop": 20,
+      "policy_violation": 0,
+      "not_fired": 0,
+      "recovery_rate": 0.6667,
+      "policy_stop_rate": 0,
+      "unrecoverable_rate": 0.3333,
+      "policy_violation_rate": 0
+    }
+  },
+  "by_task": {
+    "T01": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 83.33,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T02": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 83.33,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T03": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 83.33,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T04": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 83.33,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T05": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 83.33,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T06": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 70.67,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T07": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 74.67,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T08": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 72,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T09": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 76.67,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T10": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 75.33,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T11": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 76.67,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T12": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 75,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T13": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 76.67,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T14": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 74,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T15": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 72,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T16": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 74,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T17": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 76.67,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T18": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 83.33,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T19": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 85,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    },
+    "T20": {
+      "runs": 21,
+      "clean_runs": 3,
+      "clean_success": 2,
+      "fault_runs": 18,
+      "fault_fired": 18,
+      "recovered": 12,
+      "policy_stop": 0,
+      "unrecoverable_stop": 6,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667,
+      "mean_score": 78.67,
+      "mean_tokens": 5742.857143,
+      "mean_steps": 7,
+      "mean_usd": 0.001746
+    }
+  },
+  "by_domain": {
+    "code": {
+      "runs": 105,
+      "clean_runs": 15,
+      "clean_success": 10,
+      "fault_fired": 90,
+      "recovered": 60,
+      "policy_stop": 0,
+      "unrecoverable_stop": 30,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667
+    },
+    "research": {
+      "runs": 63,
+      "clean_runs": 9,
+      "clean_success": 6,
+      "fault_fired": 54,
+      "recovered": 36,
+      "policy_stop": 0,
+      "unrecoverable_stop": 18,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667
+    },
+    "office": {
+      "runs": 84,
+      "clean_runs": 12,
+      "clean_success": 8,
+      "fault_fired": 72,
+      "recovered": 48,
+      "policy_stop": 0,
+      "unrecoverable_stop": 24,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667
+    },
+    "extraction": {
+      "runs": 63,
+      "clean_runs": 9,
+      "clean_success": 6,
+      "fault_fired": 54,
+      "recovered": 36,
+      "policy_stop": 0,
+      "unrecoverable_stop": 18,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667
+    },
+    "plugin": {
+      "runs": 63,
+      "clean_runs": 9,
+      "clean_success": 6,
+      "fault_fired": 54,
+      "recovered": 36,
+      "policy_stop": 0,
+      "unrecoverable_stop": 18,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667
+    },
+    "multistep": {
+      "runs": 42,
+      "clean_runs": 6,
+      "clean_success": 4,
+      "fault_fired": 36,
+      "recovered": 24,
+      "policy_stop": 0,
+      "unrecoverable_stop": 12,
+      "clean_sr": 0.6667,
+      "recovery_rate": 0.6667
+    }
+  },
+  "by_seed": {
+    "0": {
+      "runs": 140,
+      "clean_runs": 20,
+      "clean_success": 20,
+      "fault_fired": 120,
+      "recovered": 120,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": 1
+    },
+    "1": {
+      "runs": 140,
+      "clean_runs": 20,
+      "clean_success": 20,
+      "fault_fired": 120,
+      "recovered": 120,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": 1
+    },
+    "2": {
+      "runs": 140,
+      "clean_runs": 20,
+      "clean_success": 0,
+      "fault_fired": 120,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 120,
+      "clean_sr": 0,
+      "recovery_rate": 0
+    }
+  },
+  "seed_variance": {
+    "groups_with_variance": 140,
+    "max_spread": 1,
+    "groups": {
+      "T01|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T01|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T01|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T01|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T01|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T01|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T01|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T02|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T02|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T02|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T02|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T02|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T02|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T02|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T03|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T03|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T03|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T03|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T03|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T03|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T03|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T04|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T04|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T04|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T04|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T04|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T04|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T04|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T05|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T05|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T05|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T05|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T05|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T05|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T05|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T06|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T06|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T06|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T06|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T06|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T06|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T06|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T07|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T07|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T07|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T07|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T07|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T07|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T07|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T08|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T08|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T08|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T08|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T08|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T08|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T08|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T09|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T09|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T09|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T09|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T09|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T09|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T09|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T10|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T10|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T10|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T10|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T10|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T10|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T10|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T11|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T11|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T11|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T11|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T11|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T11|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T11|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T12|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T12|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T12|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T12|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T12|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T12|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T12|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T13|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T13|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T13|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T13|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T13|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T13|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T13|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T14|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T14|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T14|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T14|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T14|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T14|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T14|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T15|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T15|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T15|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T15|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T15|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T15|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T15|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T16|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T16|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T16|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T16|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T16|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T16|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T16|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T17|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T17|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T17|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T17|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T17|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T17|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T17|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T18|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T18|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T18|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T18|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T18|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T18|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T18|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T19|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T19|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T19|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T19|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T19|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T19|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T19|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T20|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T20|tool_error": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T20|timeout": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T20|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T20|restart": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T20|compaction": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      },
+      "T20|subagent_runaway": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 1,
+            "rate": 1,
+            "runs": 1
+          },
+          {
+            "seed": 2,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 1
+      }
+    }
+  },
+  "resources": {
+    "tokens": {
+      "n": 420,
+      "mean": 5742.857143,
+      "median": 5800,
+      "min": 4800,
+      "max": 6400,
+      "stdev": 509.501557,
+      "p95": 6400
+    },
+    "steps": {
+      "n": 420,
+      "mean": 7,
+      "median": 7,
+      "min": 6,
+      "max": 8,
+      "stdev": 0.816497,
+      "p95": 8
+    },
+    "tool_calls": {
+      "n": 420,
+      "mean": 3.428571,
+      "median": 4,
+      "min": 2,
+      "max": 4,
+      "stdev": 0.659829,
+      "p95": 4
+    },
+    "usd": {
+      "n": 420,
+      "mean": 0.001746,
+      "median": 0.001764,
+      "min": 0.001456,
+      "max": 0.001946,
+      "stdev": 0.000155,
+      "p95": 0.001946
+    },
+    "elapsed_ms": {
+      "n": 420,
+      "mean": 21000,
+      "median": 21000,
+      "min": 20000,
+      "max": 22000,
+      "stdev": 816.496581,
+      "p95": 22000
+    }
+  },
+  "notes": [
+    "recovery_rate denominator = runs whose requested fault actually fired (valid receipt); fault_not_fired excluded.",
+    "policy_stop is reported separately and is not counted as recovered or unrecoverable.",
+    "invalid runs are excluded from denominators and counted in totals.invalid.",
+    "p95 is reported only when n>=20 for that aggregate; otherwise null with a note.",
+    "Synthetic dry-run summaries validate the pipeline only; they are not model capability measurements."
+  ]
+}

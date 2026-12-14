@@ -1,0 +1,210 @@
+[
+  {
+    "name": "simple pairs",
+    "input": "a=1\nb=2",
+    "expected": {
+      "a": "1",
+      "b": "2"
+    }
+  },
+  {
+    "name": "comments and blank lines",
+    "input": "# header\n\nhost=localhost\n\n# tail\nport=8080\n",
+    "expected": {
+      "host": "localhost",
+      "port": "8080"
+    }
+  },
+  {
+    "name": "inline comment on unquoted value",
+    "input": "port=8080 # web port",
+    "expected": {
+      "port": "8080"
+    }
+  },
+  {
+    "name": "hash inside double quotes is kept",
+    "input": "note=\"a # b\"",
+    "expected": {
+      "note": "a # b"
+    }
+  },
+  {
+    "name": "equals inside double quotes is kept",
+    "input": "expr=\"left=right\"",
+    "expected": {
+      "expr": "left=right"
+    }
+  },
+  {
+    "name": "escaped double quote",
+    "input": "msg=\"say \\\"hi\\\"\"",
+    "expected": {
+      "msg": "say \"hi\""
+    }
+  },
+  {
+    "name": "escaped backslash",
+    "input": "path=\"c:\\\\tmp\\\\x\"",
+    "expected": {
+      "path": "c:\\tmp\\x"
+    }
+  },
+  {
+    "name": "newline escape in double quotes",
+    "input": "text=\"line1\\nline2\"",
+    "expected": {
+      "text": "line1\nline2"
+    }
+  },
+  {
+    "name": "tab escape in double quotes",
+    "input": "text=\"a\\tb\"",
+    "expected": {
+      "text": "a\tb"
+    }
+  },
+  {
+    "name": "single quotes are literal",
+    "input": "raw='a \\\\ b \" c'",
+    "expected": {
+      "raw": "a \\\\ b \" c"
+    }
+  },
+  {
+    "name": "single quoted hash",
+    "input": "note='#not-a-comment'",
+    "expected": {
+      "note": "#not-a-comment"
+    }
+  },
+  {
+    "name": "empty unquoted value",
+    "input": "empty=",
+    "expected": {
+      "empty": ""
+    }
+  },
+  {
+    "name": "empty double quoted value",
+    "input": "empty=\"\"",
+    "expected": {
+      "empty": ""
+    }
+  },
+  {
+    "name": "empty single quoted value",
+    "input": "empty=''",
+    "expected": {
+      "empty": ""
+    }
+  },
+  {
+    "name": "key trimmed and value trimmed",
+    "input": "  name  =  alice  ",
+    "expected": {
+      "name": "alice"
+    }
+  },
+  {
+    "name": "dotted key",
+    "input": "db.host=localhost\ndb.port=5432",
+    "expected": {
+      "db.host": "localhost",
+      "db.port": "5432"
+    }
+  },
+  {
+    "name": "dash key",
+    "input": "feature-flag=on",
+    "expected": {
+      "feature-flag": "on"
+    }
+  },
+  {
+    "name": "duplicate key last wins",
+    "input": "k=first\nk=second",
+    "expected": {
+      "k": "second"
+    }
+  },
+  {
+    "name": "CRLF line endings",
+    "input": "a=1\r\nb=2\r\n",
+    "expected": {
+      "a": "1",
+      "b": "2"
+    }
+  },
+  {
+    "name": "value with parentheses and commas",
+    "input": "list=(a,b,c)",
+    "expected": {
+      "list": "(a,b,c)"
+    }
+  },
+  {
+    "name": "single quoted empty with spaces preserved",
+    "input": "s='  two  spaces  '",
+    "expected": {
+      "s": "  two  spaces  "
+    }
+  },
+  {
+    "name": "double quoted spaces preserved",
+    "input": "s=\"  two  spaces  \"",
+    "expected": {
+      "s": "  two  spaces  "
+    }
+  },
+  {
+    "name": "unquoted value may contain quotes",
+    "input": "a=b\"c",
+    "expected": {
+      "a": "b\"c"
+    }
+  },
+  {
+    "name": "comment marker after quoted value",
+    "input": "a=\"x\" # trailing comment",
+    "expected": {
+      "a": "x"
+    }
+  },
+  {
+    "name": "error: missing equals",
+    "input": "a=1\nbroken line",
+    "error": true,
+    "errorLine": 2
+  },
+  {
+    "name": "error: bad key starts with digit",
+    "input": "1abc=x",
+    "error": true,
+    "errorLine": 1
+  },
+  {
+    "name": "error: empty key",
+    "input": "=value",
+    "error": true,
+    "errorLine": 1
+  },
+  {
+    "name": "error: unterminated double quote",
+    "input": "a=\"oops",
+    "error": true,
+    "errorLine": 1
+  },
+  {
+    "name": "error: junk after closing quote",
+    "input": "a=\"x\" junk",
+    "error": true,
+    "errorLine": 1
+  },
+  {
+    "name": "error: invalid escape",
+    "input": "a=\"bad \\q escape\"",
+    "error": true,
+    "errorLine": 1
+  }
+]

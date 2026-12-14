@@ -1,0 +1,8 @@
+{
+  "name": "arb-config-task",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/config.test.mjs"
+  }
+}

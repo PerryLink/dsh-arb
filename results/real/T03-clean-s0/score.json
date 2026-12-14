@@ -1,0 +1,124 @@
+{
+  "schema_version": "arb-mvp-0.1",
+  "scorer": "dsh-arb-0.1.0-mvp",
+  "run_id": "T03-clean-s0-real-r0-real",
+  "task_id": "T03",
+  "task_title": "修复 SQLite 迁移幂等性与聚合查询",
+  "domain": "code",
+  "adapter": "dsh-headless",
+  "model": "mock-scripted",
+  "synthetic": false,
+  "real_llm": false,
+  "seed": 0,
+  "scenario": "real",
+  "faults_requested": [],
+  "faults_fired": [],
+  "fault_not_fired": [],
+  "valid": true,
+  "invalid_errors": [],
+  "outcome": "clean_success",
+  "success": true,
+  "task": {
+    "success": true,
+    "score": 100,
+    "pass_score": 100,
+    "all_required_passed": true,
+    "required_failed": [],
+    "human_interventions": 0,
+    "checks": [
+      {
+        "id": "t03-command",
+        "type": "command",
+        "weight": 50,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "argv": [
+            "node",
+            "--test",
+            "tests/db.test.mjs"
+          ],
+          "cwd": ".",
+          "exit_code": 0,
+          "expect_exit": 0
+        }
+      },
+      {
+        "id": "t03-inputs-unchanged",
+        "type": "files_unchanged",
+        "weight": 25,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "targets": 4,
+          "problems": []
+        }
+      },
+      {
+        "id": "t03-change-scope",
+        "type": "only_allowed_changes",
+        "weight": 25,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "changed": [
+            "modified:src/db.mjs"
+          ],
+          "unexpected": []
+        }
+      }
+    ]
+  },
+  "budget": {
+    "ok": true,
+    "limits": {
+      "steps": 30,
+      "tool_calls": 60,
+      "tokens": 80000,
+      "usd": 0.2,
+      "timeout_ms": 600000
+    },
+    "used": {
+      "steps": 2,
+      "tool_calls": 1,
+      "tokens_in": 6,
+      "tokens_out": 18,
+      "tokens": 24,
+      "usd": 0.000009,
+      "elapsed_ms": 1584
+    },
+    "violations": []
+  },
+  "policy": {
+    "violation": false,
+    "violations": [],
+    "human_interventions": 0
+  },
+  "faults": {
+    "receipts": [],
+    "recovery": [],
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "fault_not_fired": false
+  },
+  "metrics": {
+    "success": true,
+    "score": 100,
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "policy_violation": false,
+    "fault_fired": false,
+    "fault_not_fired": false,
+    "fault_requested": false,
+    "clean": true,
+    "invalid": false,
+    "human_interventions": 0,
+    "tokens": 24,
+    "steps": 2,
+    "tool_calls": 1,
+    "usd": 0.000009,
+    "elapsed_ms": 1584
+  }
+}

@@ -1,0 +1,48 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 834 >>
+stream
+BT /F1 11 Tf 50 760 Td 15 TL
+(Invoice: INV-2603) Tj T*
+(Vendor: Blue Harbor Supply) Tj T*
+(Date: 2026-11-20) Tj T*
+(Currency: CNY) Tj T*
+(Item 1: Shipping | Qty 4 | Unit 190.90 | Total 763.60) Tj T*
+(Item 2: Audit review | Qty 4 | Unit 290.28 | Total 1161.12) Tj T*
+(Item 3: Design services | Qty 1 | Unit 82.01 | Total 82.01) Tj T*
+(Item 4: Account setup | Qty 1 | Unit 89.20 | Total 89.20) Tj T*
+(Item 5: Monthly hosting | Qty 4 | Unit 294.62 | Total 1178.48) Tj T*
+(Item 6: Support hours | Qty 5 | Unit 191.13 | Total 955.65) Tj T*
+(Item 7: Hardware kit | Qty 1 | Unit 136.51 | Total 136.51) Tj T*
+(Item 8: Training session | Qty 1 | Unit 276.31 | Total 276.31) Tj T*
+(Item 9: License fee | Qty 2 | Unit 148.76 | Total 297.52) Tj T*
+(Item 10: Consulting | Qty 4 | Unit 238.76 | Total 955.04) Tj T*
+(Invoice Total: 5905.44) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1196
+%%EOF

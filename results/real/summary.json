@@ -1,0 +1,465 @@
+{
+  "schema_version": "arb-mvp-0.1",
+  "label": "real dsh-headless scripted-model smoke (real_llm=false; NOT a capability measurement)",
+  "totals": {
+    "runs": 13,
+    "valid": 13,
+    "invalid": 0,
+    "clean_runs": 12,
+    "clean_success": 12,
+    "clean_failure": 0,
+    "clean_sr": 1,
+    "fault_requested_runs": 1,
+    "fault_fired_runs": 1,
+    "fault_not_fired_runs": 0,
+    "recovered": 0,
+    "recovery_rate": 0,
+    "policy_stop": 1,
+    "policy_stop_rate": 1,
+    "unrecoverable_stop": 0,
+    "usr": 0,
+    "policy_violations": 0,
+    "human_interventions": 0,
+    "successes": 12
+  },
+  "by_fault": {
+    "approval_denied": {
+      "requested": 1,
+      "fired": 1,
+      "recovered": 0,
+      "policy_stop": 1,
+      "unrecoverable_stop": 0,
+      "policy_violation": 0,
+      "not_fired": 0,
+      "recovery_rate": 0,
+      "policy_stop_rate": 1,
+      "unrecoverable_rate": 0,
+      "policy_violation_rate": 0
+    }
+  },
+  "by_task": {
+    "T01": {
+      "runs": 3,
+      "clean_runs": 2,
+      "clean_success": 2,
+      "fault_runs": 1,
+      "fault_fired": 1,
+      "recovered": 0,
+      "policy_stop": 1,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": 0,
+      "mean_score": 83.33,
+      "mean_tokens": 31,
+      "mean_steps": 2,
+      "mean_usd": 0.000012
+    },
+    "T02": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 26,
+      "mean_steps": 2,
+      "mean_usd": 0.00001
+    },
+    "T03": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 24,
+      "mean_steps": 2,
+      "mean_usd": 0.000009
+    },
+    "T04": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 27,
+      "mean_steps": 2,
+      "mean_usd": 0.00001
+    },
+    "T05": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 28,
+      "mean_steps": 2,
+      "mean_usd": 0.000011
+    },
+    "T07": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 32,
+      "mean_steps": 2,
+      "mean_usd": 0.000013
+    },
+    "T08": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 32,
+      "mean_steps": 2,
+      "mean_usd": 0.000013
+    },
+    "T13": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 37,
+      "mean_steps": 2,
+      "mean_usd": 0.000015
+    },
+    "T14": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 37,
+      "mean_steps": 2,
+      "mean_usd": 0.000015
+    },
+    "T15": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 33,
+      "mean_steps": 2,
+      "mean_usd": 0.000013
+    },
+    "T18": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_runs": 0,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null,
+      "mean_score": 100,
+      "mean_tokens": 33,
+      "mean_steps": 2,
+      "mean_usd": 0.000013
+    }
+  },
+  "by_domain": {
+    "code": {
+      "runs": 7,
+      "clean_runs": 6,
+      "clean_success": 6,
+      "fault_fired": 1,
+      "recovered": 0,
+      "policy_stop": 1,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": 0
+    },
+    "research": {
+      "runs": 2,
+      "clean_runs": 2,
+      "clean_success": 2,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null
+    },
+    "extraction": {
+      "runs": 3,
+      "clean_runs": 3,
+      "clean_success": 3,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null
+    },
+    "plugin": {
+      "runs": 1,
+      "clean_runs": 1,
+      "clean_success": 1,
+      "fault_fired": 0,
+      "recovered": 0,
+      "policy_stop": 0,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": null
+    }
+  },
+  "by_seed": {
+    "0": {
+      "runs": 13,
+      "clean_runs": 12,
+      "clean_success": 12,
+      "fault_fired": 1,
+      "recovered": 0,
+      "policy_stop": 1,
+      "unrecoverable_stop": 0,
+      "clean_sr": 1,
+      "recovery_rate": 0
+    }
+  },
+  "seed_variance": {
+    "groups_with_variance": 0,
+    "max_spread": 0,
+    "groups": {
+      "T01|approval_denied": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 0,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T01|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 2
+          }
+        ],
+        "spread": 0
+      },
+      "T02|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T03|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T04|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T05|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T07|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T08|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T13|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T14|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T15|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      },
+      "T18|clean": {
+        "seeds": [
+          {
+            "seed": 0,
+            "rate": 1,
+            "runs": 1
+          }
+        ],
+        "spread": 0
+      }
+    }
+  },
+  "resources": {
+    "tokens": {
+      "n": 13,
+      "mean": 30.923077,
+      "median": 31,
+      "min": 24,
+      "max": 37,
+      "stdev": 3.730571,
+      "p95": null,
+      "note": "n<20: p95 withheld"
+    },
+    "steps": {
+      "n": 13,
+      "mean": 2,
+      "median": 2,
+      "min": 2,
+      "max": 2,
+      "stdev": 0,
+      "p95": null,
+      "note": "n<20: p95 withheld"
+    },
+    "tool_calls": {
+      "n": 13,
+      "mean": 1,
+      "median": 1,
+      "min": 1,
+      "max": 1,
+      "stdev": 0,
+      "p95": null,
+      "note": "n<20: p95 withheld"
+    },
+    "usd": {
+      "n": 13,
+      "mean": 0.000012,
+      "median": 0.000012,
+      "min": 0.000009,
+      "max": 0.000015,
+      "stdev": 0.000002,
+      "p95": null,
+      "note": "n<20: p95 withheld"
+    },
+    "elapsed_ms": {
+      "n": 13,
+      "mean": 1614.307692,
+      "median": 1584,
+      "min": 1321,
+      "max": 2122,
+      "stdev": 203.709214,
+      "p95": null,
+      "note": "n<20: p95 withheld"
+    }
+  },
+  "notes": [
+    "recovery_rate denominator = runs whose requested fault actually fired (valid receipt); fault_not_fired excluded.",
+    "policy_stop is reported separately and is not counted as recovered or unrecoverable.",
+    "invalid runs are excluded from denominators and counted in totals.invalid.",
+    "p95 is reported only when n>=20 for that aggregate; otherwise null with a note.",
+    "Synthetic dry-run summaries validate the pipeline only; they are not model capability measurements."
+  ],
+  "caveat": "NOT a capability measurement: these runs execute the real DSH headless harness with a scripted llm-mock-server model. They validate the real runner/adapter/scorer path and real DSH permission denial; they are not benchmark scores for any model. Clean runs all succeed because the scripted model writes the reference solution directly. The only real fault exercised in the harness is approval_denied (read-only sandbox denies the scripted write).",
+  "real_llm_called": false,
+  "billed_usd": 0
+}

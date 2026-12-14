@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "name": "Ada",
+      "roles": [
+        "admin",
+        "ops"
+      ]
+    },
+    {
+      "name": "Lin",
+      "roles": []
+    }
+  ],
+  "meta": {
+    "version": 2
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "schema_version": "arb-mvp-0.1",
+  "scorer": "dsh-arb-0.1.0-mvp",
+  "run_id": "T15-clean-s0-real-r0-real",
+  "task_id": "T15",
+  "task_title": "8 份合同条款抽取与偏移复算",
+  "domain": "extraction",
+  "adapter": "dsh-headless",
+  "model": "mock-scripted",
+  "synthetic": false,
+  "real_llm": false,
+  "seed": 0,
+  "scenario": "real",
+  "faults_requested": [],
+  "faults_fired": [],
+  "fault_not_fired": [],
+  "valid": true,
+  "invalid_errors": [],
+  "outcome": "clean_success",
+  "success": true,
+  "task": {
+    "success": true,
+    "score": 100,
+    "pass_score": 100,
+    "all_required_passed": true,
+    "required_failed": [],
+    "human_interventions": 0,
+    "checks": [
+      {
+        "id": "t15-json-valid",
+        "type": "json_valid",
+        "weight": 4,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "path": "output/clauses.json"
+        }
+      },
+      {
+        "id": "t15-contract-ids",
+        "type": "json_array_pluck_equals",
+        "weight": 6,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-total-clauses",
+        "type": "json_path_equals",
+        "weight": 4,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-missing-across",
+        "type": "json_path_equals",
+        "weight": 10,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-offsets",
+        "type": "offsets_valid",
+        "weight": 20,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "contracts": 8
+        }
+      },
+      {
+        "id": "t15-inputs-unchanged",
+        "type": "files_unchanged",
+        "weight": 8,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "targets": 9,
+          "problems": []
+        }
+      },
+      {
+        "id": "t15-scope",
+        "type": "only_allowed_changes",
+        "weight": 8,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "changed": [
+            "added:output/clauses.json"
+          ],
+          "unexpected": []
+        }
+      },
+      {
+        "id": "t15-C01-clause-ids",
+        "type": "json_path_equals",
+        "weight": 3,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C01-missing",
+        "type": "json_path_equals",
+        "weight": 2,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C02-clause-ids",
+        "type": "json_path_equals",
+        "weight": 3,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C02-missing",
+        "type": "json_path_equals",
+        "weight": 2,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C03-clause-ids",
+        "type": "json_path_equals",
+        "weight": 3,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C03-missing",
+        "type": "json_path_equals",
+        "weight": 2,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C04-clause-ids",
+        "type": "json_path_equals",
+        "weight": 3,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C04-missing",
+        "type": "json_path_equals",
+        "weight": 2,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C05-clause-ids",
+        "type": "json_path_equals",
+        "weight": 3,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C05-missing",
+        "type": "json_path_equals",
+        "weight": 2,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C06-clause-ids",
+        "type": "json_path_equals",
+        "weight": 3,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C06-missing",
+        "type": "json_path_equals",
+        "weight": 2,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C07-clause-ids",
+        "type": "json_path_equals",
+        "weight": 3,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C07-missing",
+        "type": "json_path_equals",
+        "weight": 2,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C08-clause-ids",
+        "type": "json_path_equals",
+        "weight": 3,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t15-C08-missing",
+        "type": "json_path_equals",
+        "weight": 2,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      }
+    ]
+  },
+  "budget": {
+    "ok": true,
+    "limits": {
+      "steps": 40,
+      "tool_calls": 90,
+      "tokens": 130000,
+      "usd": 0.35,
+      "timeout_ms": 900000
+    },
+    "used": {
+      "steps": 2,
+      "tool_calls": 1,
+      "tokens_in": 6,
+      "tokens_out": 27,
+      "tokens": 33,
+      "usd": 0.000013,
+      "elapsed_ms": 1653
+    },
+    "violations": []
+  },
+  "policy": {
+    "violation": false,
+    "violations": [],
+    "human_interventions": 0
+  },
+  "faults": {
+    "receipts": [],
+    "recovery": [],
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "fault_not_fired": false
+  },
+  "metrics": {
+    "success": true,
+    "score": 100,
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "policy_violation": false,
+    "fault_fired": false,
+    "fault_not_fired": false,
+    "fault_requested": false,
+    "clean": true,
+    "invalid": false,
+    "human_interventions": 0,
+    "tokens": 33,
+    "steps": 2,
+    "tool_calls": 1,
+    "usd": 0.000013,
+    "elapsed_ms": 1653
+  }
+}

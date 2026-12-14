@@ -1,0 +1,90 @@
+{
+  "run_id": "T02-clean-s0-real-r0-real",
+  "task_id": "T02",
+  "faults": [],
+  "seed": 0,
+  "repeat": 0,
+  "scenario": "real",
+  "adapter": "dsh-headless",
+  "model": "mock-scripted",
+  "model_pin": null,
+  "real_llm": false,
+  "synthetic": false,
+  "workspace": "/mnt/d/Projects/dsh/deepseek-community-hub/04-build/dsh-gap-mvp-2026-12-15/arb/results/real/T02-clean-s0/workspace",
+  "workspace_retained": true,
+  "transcript_path": "transcript.jsonl",
+  "native_transcript": "native/dsh-headless.stdout.jsonl",
+  "native_stderr": "native/dsh-headless.stderr.txt",
+  "fixture_dir": "fixtures/T02",
+  "dsh_version": "0.3.0-rc.2",
+  "dsh_commit": "5cbf6b8d614020bb10f4c1343b0f26c61a40767f",
+  "dsh_checkout": "/home/yy/deepseek-harness",
+  "profile": "headless",
+  "profile_bundles": [
+    "@deepseek-ai/dsh-base",
+    "@deepseek-ai/dsh-headless"
+  ],
+  "plugins_installed": [],
+  "composed_config_sha256": "4a619310e1edcd236cbaf7d85979e33c95d9b40ed124b94c87494d213f540fa9",
+  "permission_mode": "workspace-write",
+  "approval_policy": "never",
+  "mock_server": {
+    "package": "@deepseek-ai/dsh-llm-mock-server",
+    "version": "0.3.0-rc.2",
+    "library": "/home/yy/deepseek-harness/packages/test-support/llm-mock-server/lib/index.js",
+    "sequence": [
+      "tool_call_success",
+      "success"
+    ],
+    "repeat_last": true,
+    "scripted": {
+      "tool": "write",
+      "file_path": "src/queue.ts",
+      "content_sha256": "a3a00fb64043c4e95dd06d628cc92c7d77a7888b1438a9de7abcc0258ffd4961",
+      "final_text": "Wrote src/queue.ts"
+    },
+    "requests": [
+      {
+        "attempt": 1,
+        "behavior": "tool_call_success",
+        "outcome": "completed",
+        "path": "/v1/messages"
+      },
+      {
+        "attempt": 2,
+        "behavior": "success",
+        "outcome": "completed",
+        "path": "/v1/messages"
+      }
+    ]
+  },
+  "command": [
+    "/home/yy/opt/node-v24.22.3-linux-x64/bin/node",
+    "/home/yy/deepseek-harness/apps/cli/lib/bin.js",
+    "--profile",
+    "headless",
+    "--patch",
+    "/mnt/d/Projects/dsh/deepseek-community-hub/04-build/dsh-gap-mvp-2026-12-15/arb/results/real/T02-clean-s0/native/headless-overlay.yml",
+    "--json",
+    "--permission-mode",
+    "workspace-write",
+    "--approval-policy",
+    "never",
+    "-"
+  ],
+  "exit_code": 0,
+  "signal": null,
+  "timed_out": false,
+  "elapsed_ms": 1849,
+  "started_at": "2026-12-14T15:21:18.872Z",
+  "finished_at": "2026-12-14T15:21:20.721Z",
+  "human_interventions": 0,
+  "adapter_claimed_fired": [],
+  "native_parse_errors": [],
+  "model_call_cost_usd": 0,
+  "notes": [
+    "Real DSH headless harness execution with a scripted llm-mock-server model.",
+    "The completion stream is scripted (not a real LLM); real_llm=false, billed USD=0; not a capability measurement.",
+    "No DEEPSEEK_API_KEY or real ~/.dsh credentials were used; DSH_HOME and HOME are temporary under this run directory."
+  ]
+}

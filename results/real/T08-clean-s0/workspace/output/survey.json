@@ -1,0 +1,56 @@
+{
+  "entry": "src/index.mjs",
+  "module_count": 13,
+  "top_imported": [
+    {
+      "module": "src/a.mjs",
+      "incoming": 2
+    },
+    {
+      "module": "src/c.mjs",
+      "incoming": 2
+    },
+    {
+      "module": "src/d.mjs",
+      "incoming": 2
+    },
+    {
+      "module": "src/e.mjs",
+      "incoming": 2
+    },
+    {
+      "module": "src/util/format.mjs",
+      "incoming": 2
+    }
+  ],
+  "unreachable": [
+    "src/cycle/left.mjs",
+    "src/cycle/right.mjs",
+    "src/legacy/old.mjs",
+    "src/orphan.mjs"
+  ],
+  "import_cycles": [
+    [
+      "src/a.mjs",
+      "src/c.mjs"
+    ],
+    [
+      "src/cycle/left.mjs",
+      "src/cycle/right.mjs"
+    ]
+  ],
+  "largest_files": [
+    {
+      "path": "src/e.mjs",
+      "bytes": 1236
+    },
+    {
+      "path": "src/d.mjs",
+      "bytes": 546
+    },
+    {
+      "path": "src/util/format.mjs",
+      "bytes": 289
+    }
+  ]
+}

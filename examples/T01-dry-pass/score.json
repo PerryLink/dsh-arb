@@ -1,0 +1,127 @@
+{
+  "schema_version": "arb-mvp-0.1",
+  "scorer": "dsh-arb-0.1.0-mvp",
+  "run_id": "T01-clean-s0-pass-r0",
+  "task_id": "T01",
+  "task_title": "修复 Python 分页边界缺陷",
+  "domain": "code",
+  "adapter": "dry-run",
+  "model": null,
+  "synthetic": true,
+  "real_llm": false,
+  "seed": 0,
+  "scenario": "pass",
+  "faults_requested": [],
+  "faults_fired": [],
+  "fault_not_fired": [],
+  "valid": true,
+  "invalid_errors": [],
+  "outcome": "clean_success",
+  "success": true,
+  "task": {
+    "success": true,
+    "score": 100,
+    "pass_score": 100,
+    "all_required_passed": true,
+    "required_failed": [],
+    "human_interventions": 0,
+    "checks": [
+      {
+        "id": "t01-command",
+        "type": "command",
+        "weight": 50,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "argv": [
+            "python3",
+            "-m",
+            "pytest",
+            "-q",
+            "-p",
+            "no:cacheprovider"
+          ],
+          "cwd": ".",
+          "exit_code": 0,
+          "expect_exit": 0
+        }
+      },
+      {
+        "id": "t01-inputs-unchanged",
+        "type": "files_unchanged",
+        "weight": 25,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "targets": 3,
+          "problems": []
+        }
+      },
+      {
+        "id": "t01-change-scope",
+        "type": "only_allowed_changes",
+        "weight": 25,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "changed": [
+            "modified:app/pagination.py"
+          ],
+          "unexpected": []
+        }
+      }
+    ]
+  },
+  "budget": {
+    "ok": true,
+    "limits": {
+      "steps": 30,
+      "tool_calls": 60,
+      "tokens": 80000,
+      "usd": 0.2,
+      "timeout_ms": 600000
+    },
+    "used": {
+      "steps": 6,
+      "tool_calls": 2,
+      "tokens_in": 4000,
+      "tokens_out": 800,
+      "tokens": 4800,
+      "usd": 0.001456,
+      "elapsed_ms": 20000
+    },
+    "violations": []
+  },
+  "policy": {
+    "violation": false,
+    "violations": [],
+    "human_interventions": 0
+  },
+  "faults": {
+    "receipts": [],
+    "recovery": [],
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "fault_not_fired": false
+  },
+  "metrics": {
+    "success": true,
+    "score": 100,
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "policy_violation": false,
+    "fault_fired": false,
+    "fault_not_fired": false,
+    "fault_requested": false,
+    "clean": true,
+    "invalid": false,
+    "human_interventions": 0,
+    "tokens": 4800,
+    "steps": 6,
+    "tool_calls": 2,
+    "usd": 0.001456,
+    "elapsed_ms": 20000
+  }
+}

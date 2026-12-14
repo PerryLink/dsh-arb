@@ -1,0 +1,8 @@
+{
+  "name": "arb-weekly-stats",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/stats.test.mjs"
+  }
+}

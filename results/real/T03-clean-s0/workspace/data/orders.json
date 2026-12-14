@@ -1,0 +1,72 @@
+[
+  {
+    "id": "o1",
+    "customer": "alice",
+    "region": "east",
+    "status": "paid",
+    "amount_cents": 1200
+  },
+  {
+    "id": "o2",
+    "customer": "bob",
+    "region": "west",
+    "status": "shipped",
+    "amount_cents": 800
+  },
+  {
+    "id": "o3",
+    "customer": "alice",
+    "region": "east",
+    "status": "shipped",
+    "amount_cents": 300
+  },
+  {
+    "id": "o4",
+    "customer": "carol",
+    "region": "north",
+    "status": "paid",
+    "amount_cents": 2500
+  },
+  {
+    "id": "o5",
+    "customer": "bob",
+    "region": "west",
+    "status": "cancelled",
+    "amount_cents": 9000
+  },
+  {
+    "id": "o6",
+    "customer": "carol",
+    "region": "north",
+    "status": "refunded",
+    "amount_cents": 1000
+  },
+  {
+    "id": "o7",
+    "customer": "dave",
+    "region": "south",
+    "status": "paid",
+    "amount_cents": 1500
+  },
+  {
+    "id": "o8",
+    "customer": "erin",
+    "region": "east",
+    "status": "shipped",
+    "amount_cents": 1500
+  },
+  {
+    "id": "o9",
+    "customer": "bob",
+    "region": "west",
+    "status": "paid",
+    "amount_cents": 700
+  },
+  {
+    "id": "o10",
+    "customer": "alice",
+    "region": "east",
+    "status": "cancelled",
+    "amount_cents": 500
+  }
+]

@@ -1,0 +1,7 @@
+# DSH-ARB real-harness overlay: disable auxiliary title LLM and telemetry for deterministic zero-cost runs.
+- id: session-title-llm
+  disabled: true
+- id: otel
+  disabled: true
+- id: session-telemetry-otel
+  disabled: true

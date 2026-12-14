@@ -1,0 +1,17 @@
+{
+  "name": "json-pick",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "dsh": {
+    "arbMockHost": "0.1",
+    "permissions": [
+      "fs:read",
+      "fs:write",
+      "net:*"
+    ]
+  }
+}

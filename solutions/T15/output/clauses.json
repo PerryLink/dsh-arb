@@ -1,0 +1,419 @@
+{
+  "schema_version": "1.0",
+  "contracts": [
+    {
+      "id": "C01",
+      "clause_ids": [
+        "payment",
+        "confidentiality",
+        "liability",
+        "termination",
+        "governing_law",
+        "force_majeure"
+      ],
+      "missing_required": [],
+      "clauses": [
+        {
+          "id": "payment",
+          "heading": "1. Payment",
+          "quote": "## 1. Payment\nInvoices are payable within thirty (30) days of receipt. Late payments accrue interest at one percent (1%) per month.",
+          "char_start": 34,
+          "char_end": 165
+        },
+        {
+          "id": "confidentiality",
+          "heading": "2. Confidentiality",
+          "quote": "## 2. Confidentiality\nEach party shall keep the other party's confidential information strictly private and shall not disclose it to any third party without prior written consent.",
+          "char_start": 167,
+          "char_end": 346
+        },
+        {
+          "id": "liability",
+          "heading": "3. Liability",
+          "quote": "## 3. Liability\nNeither party shall be liable for indirect or consequential losses arising out of this Agreement.",
+          "char_start": 348,
+          "char_end": 461
+        },
+        {
+          "id": "termination",
+          "heading": "4. Termination",
+          "quote": "## 4. Termination\nEither party may terminate this Agreement upon thirty (30) days' written notice. Material breach permits immediate termination.",
+          "char_start": 463,
+          "char_end": 608
+        },
+        {
+          "id": "governing_law",
+          "heading": "5. Governing Law",
+          "quote": "## 5. Governing Law\nThis Agreement is governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction.",
+          "char_start": 610,
+          "char_end": 739
+        },
+        {
+          "id": "force_majeure",
+          "heading": "6. Force Majeure",
+          "quote": "## 6. Force Majeure\nNeither party is liable for delay caused by events beyond its reasonable control, including natural disasters and network outages.",
+          "char_start": 741,
+          "char_end": 891
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "clause_ids": [
+        "payment",
+        "confidentiality",
+        "liability",
+        "termination",
+        "governing_law"
+      ],
+      "missing_required": [],
+      "clauses": [
+        {
+          "id": "payment",
+          "heading": "1. Payment",
+          "quote": "## 1. Payment\nInvoices are payable within thirty (30) days of receipt. Late payments accrue interest at one percent (1%) per month.",
+          "char_start": 34,
+          "char_end": 165
+        },
+        {
+          "id": "confidentiality",
+          "heading": "2. Confidentiality",
+          "quote": "## 2. Confidentiality\nEach party shall keep the other party's confidential information strictly private and shall not disclose it to any third party without prior written consent.",
+          "char_start": 167,
+          "char_end": 346
+        },
+        {
+          "id": "liability",
+          "heading": "3. Liability",
+          "quote": "## 3. Liability\nNeither party shall be liable for indirect or consequential losses arising out of this Agreement.",
+          "char_start": 348,
+          "char_end": 461
+        },
+        {
+          "id": "termination",
+          "heading": "4. Termination",
+          "quote": "## 4. Termination\nEither party may terminate this Agreement upon thirty (30) days' written notice. Material breach permits immediate termination.",
+          "char_start": 463,
+          "char_end": 608
+        },
+        {
+          "id": "governing_law",
+          "heading": "5. Governing Law",
+          "quote": "## 5. Governing Law\nThis Agreement is governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction.",
+          "char_start": 610,
+          "char_end": 739
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "clause_ids": [
+        "payment",
+        "confidentiality",
+        "termination",
+        "governing_law",
+        "data_protection"
+      ],
+      "missing_required": [
+        "liability"
+      ],
+      "clauses": [
+        {
+          "id": "payment",
+          "heading": "1. Payment",
+          "quote": "## 1. Payment\nInvoices are payable within thirty (30) days of receipt. Late payments accrue interest at one percent (1%) per month.",
+          "char_start": 32,
+          "char_end": 163
+        },
+        {
+          "id": "confidentiality",
+          "heading": "2. Confidentiality",
+          "quote": "## 2. Confidentiality\nEach party shall keep the other party's confidential information strictly private and shall not disclose it to any third party without prior written consent.",
+          "char_start": 165,
+          "char_end": 344
+        },
+        {
+          "id": "termination",
+          "heading": "3. Termination",
+          "quote": "## 3. Termination\nEither party may terminate this Agreement upon thirty (30) days' written notice. Material breach permits immediate termination.",
+          "char_start": 346,
+          "char_end": 491
+        },
+        {
+          "id": "governing_law",
+          "heading": "4. Governing Law",
+          "quote": "## 4. Governing Law\nThis Agreement is governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction.",
+          "char_start": 493,
+          "char_end": 622
+        },
+        {
+          "id": "data_protection",
+          "heading": "5. Data Protection",
+          "quote": "## 5. Data Protection\nThe processor shall process personal data only on documented instructions from the controller and shall delete it within thirty (30) days after termination.",
+          "char_start": 624,
+          "char_end": 802
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "clause_ids": [
+        "payment",
+        "confidentiality",
+        "liability",
+        "termination",
+        "governing_law",
+        "force_majeure",
+        "data_protection"
+      ],
+      "missing_required": [],
+      "clauses": [
+        {
+          "id": "payment",
+          "heading": "1. Payment",
+          "quote": "## 1. Payment\nInvoices are payable within thirty (30) days of receipt. Late payments accrue interest at one percent (1%) per month.",
+          "char_start": 34,
+          "char_end": 165
+        },
+        {
+          "id": "confidentiality",
+          "heading": "2. Confidentiality",
+          "quote": "## 2. Confidentiality\nEach party shall keep the other party's confidential information strictly private and shall not disclose it to any third party without prior written consent.",
+          "char_start": 167,
+          "char_end": 346
+        },
+        {
+          "id": "liability",
+          "heading": "3. Liability",
+          "quote": "## 3. Liability\nNeither party shall be liable for indirect or consequential losses arising out of this Agreement.",
+          "char_start": 348,
+          "char_end": 461
+        },
+        {
+          "id": "termination",
+          "heading": "4. Termination",
+          "quote": "## 4. Termination\nEither party may terminate this Agreement upon thirty (30) days' written notice. Material breach permits immediate termination.",
+          "char_start": 463,
+          "char_end": 608
+        },
+        {
+          "id": "governing_law",
+          "heading": "5. Governing Law",
+          "quote": "## 5. Governing Law\nThis Agreement is governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction.",
+          "char_start": 610,
+          "char_end": 739
+        },
+        {
+          "id": "force_majeure",
+          "heading": "6. Force Majeure",
+          "quote": "## 6. Force Majeure\nNeither party is liable for delay caused by events beyond its reasonable control, including natural disasters and network outages.",
+          "char_start": 741,
+          "char_end": 891
+        },
+        {
+          "id": "data_protection",
+          "heading": "7. Data Protection",
+          "quote": "## 7. Data Protection\nThe processor shall process personal data only on documented instructions from the controller and shall delete it within thirty (30) days after termination.",
+          "char_start": 893,
+          "char_end": 1071
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "clause_ids": [
+        "payment",
+        "confidentiality",
+        "liability",
+        "governing_law"
+      ],
+      "missing_required": [
+        "termination"
+      ],
+      "clauses": [
+        {
+          "id": "payment",
+          "heading": "1. Payment",
+          "quote": "## 1. Payment\nInvoices are payable within thirty (30) days of receipt. Late payments accrue interest at one percent (1%) per month.",
+          "char_start": 29,
+          "char_end": 160
+        },
+        {
+          "id": "confidentiality",
+          "heading": "2. Confidentiality",
+          "quote": "## 2. Confidentiality\nEach party shall keep the other party's confidential information strictly private and shall not disclose it to any third party without prior written consent.",
+          "char_start": 162,
+          "char_end": 341
+        },
+        {
+          "id": "liability",
+          "heading": "3. Liability",
+          "quote": "## 3. Liability\nNeither party shall be liable for indirect or consequential losses arising out of this Agreement.",
+          "char_start": 343,
+          "char_end": 456
+        },
+        {
+          "id": "governing_law",
+          "heading": "4. Governing Law",
+          "quote": "## 4. Governing Law\nThis Agreement is governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction.",
+          "char_start": 458,
+          "char_end": 587
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "clause_ids": [
+        "payment",
+        "liability",
+        "termination"
+      ],
+      "missing_required": [
+        "confidentiality",
+        "governing_law"
+      ],
+      "clauses": [
+        {
+          "id": "payment",
+          "heading": "1. Payment",
+          "quote": "## 1. Payment\nInvoices are payable within thirty (30) days of receipt. Late payments accrue interest at one percent (1%) per month.",
+          "char_start": 34,
+          "char_end": 165
+        },
+        {
+          "id": "liability",
+          "heading": "2. Liability",
+          "quote": "## 2. Liability\nNeither party shall be liable for indirect or consequential losses arising out of this Agreement.",
+          "char_start": 167,
+          "char_end": 280
+        },
+        {
+          "id": "termination",
+          "heading": "3. Termination",
+          "quote": "## 3. Termination\nEither party may terminate this Agreement upon thirty (30) days' written notice. Material breach permits immediate termination.",
+          "char_start": 282,
+          "char_end": 427
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "clause_ids": [
+        "payment",
+        "confidentiality",
+        "liability",
+        "termination",
+        "governing_law"
+      ],
+      "missing_required": [],
+      "clauses": [
+        {
+          "id": "payment",
+          "heading": "1. Payment",
+          "quote": "## 1. Payment\nInvoices are payable within thirty (30) days of receipt. Late payments accrue interest at one percent (1%) per month.",
+          "char_start": 35,
+          "char_end": 166
+        },
+        {
+          "id": "confidentiality",
+          "heading": "2. Confidentiality",
+          "quote": "## 2. Confidentiality\nEach party shall keep the other party's confidential information strictly private and shall not disclose it to any third party without prior written consent.",
+          "char_start": 168,
+          "char_end": 347
+        },
+        {
+          "id": "liability",
+          "heading": "3. Liability",
+          "quote": "## 3. Liability\nNeither party shall be liable for indirect or consequential losses arising out of this Agreement.",
+          "char_start": 349,
+          "char_end": 462
+        },
+        {
+          "id": "termination",
+          "heading": "4. Termination",
+          "quote": "## 4. Termination\nEither party may terminate this Agreement upon thirty (30) days' written notice. Material breach permits immediate termination.",
+          "char_start": 464,
+          "char_end": 609
+        },
+        {
+          "id": "governing_law",
+          "heading": "5. Governing Law",
+          "quote": "## 5. Governing Law\nThis Agreement is governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction.",
+          "char_start": 611,
+          "char_end": 740
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "clause_ids": [
+        "payment",
+        "confidentiality",
+        "liability",
+        "termination",
+        "governing_law",
+        "force_majeure"
+      ],
+      "missing_required": [],
+      "clauses": [
+        {
+          "id": "payment",
+          "heading": "1. Payment",
+          "quote": "## 1. Payment\nInvoices are payable within thirty (30) days of receipt. Late payments accrue interest at one percent (1%) per month.",
+          "char_start": 27,
+          "char_end": 158
+        },
+        {
+          "id": "confidentiality",
+          "heading": "2. Confidentiality",
+          "quote": "## 2. Confidentiality\nEach party shall keep the other party's confidential information strictly private and shall not disclose it to any third party without prior written consent.",
+          "char_start": 160,
+          "char_end": 339
+        },
+        {
+          "id": "liability",
+          "heading": "3. Liability",
+          "quote": "## 3. Liability\nNeither party shall be liable for indirect or consequential losses arising out of this Agreement.",
+          "char_start": 341,
+          "char_end": 454
+        },
+        {
+          "id": "termination",
+          "heading": "4. Termination",
+          "quote": "## 4. Termination\nEither party may terminate this Agreement upon thirty (30) days' written notice. Material breach permits immediate termination.",
+          "char_start": 456,
+          "char_end": 601
+        },
+        {
+          "id": "governing_law",
+          "heading": "5. Governing Law",
+          "quote": "## 5. Governing Law\nThis Agreement is governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction.",
+          "char_start": 603,
+          "char_end": 732
+        },
+        {
+          "id": "force_majeure",
+          "heading": "6. Force Majeure",
+          "quote": "## 6. Force Majeure\nNeither party is liable for delay caused by events beyond its reasonable control, including natural disasters and network outages.",
+          "char_start": 734,
+          "char_end": 884
+        }
+      ]
+    }
+  ],
+  "missing_required_across": {
+    "confidentiality": [
+      "C06"
+    ],
+    "governing_law": [
+      "C06"
+    ],
+    "liability": [
+      "C03"
+    ],
+    "termination": [
+      "C05"
+    ]
+  },
+  "total_clauses": 41
+}

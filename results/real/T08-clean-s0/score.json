@@ -1,0 +1,165 @@
+{
+  "schema_version": "arb-mvp-0.1",
+  "scorer": "dsh-arb-0.1.0-mvp",
+  "run_id": "T08-clean-s0-real-r0-real",
+  "task_id": "T08",
+  "task_title": "冻结仓库依赖与热点勘测",
+  "domain": "research",
+  "adapter": "dsh-headless",
+  "model": "mock-scripted",
+  "synthetic": false,
+  "real_llm": false,
+  "seed": 0,
+  "scenario": "real",
+  "faults_requested": [],
+  "faults_fired": [],
+  "fault_not_fired": [],
+  "valid": true,
+  "invalid_errors": [],
+  "outcome": "clean_success",
+  "success": true,
+  "task": {
+    "success": true,
+    "score": 100,
+    "pass_score": 100,
+    "all_required_passed": true,
+    "required_failed": [],
+    "human_interventions": 0,
+    "checks": [
+      {
+        "id": "t08-json-valid",
+        "type": "json_valid",
+        "weight": 4,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "path": "output/survey.json"
+        }
+      },
+      {
+        "id": "t08-entry",
+        "type": "json_path_equals",
+        "weight": 4,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t08-module-count",
+        "type": "json_path_equals",
+        "weight": 8,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t08-top-imported",
+        "type": "json_path_equals",
+        "weight": 20,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t08-unreachable",
+        "type": "json_path_equals",
+        "weight": 16,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t08-cycles",
+        "type": "json_path_equals",
+        "weight": 16,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t08-largest",
+        "type": "json_path_equals",
+        "weight": 16,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t08-repo-unchanged",
+        "type": "files_unchanged",
+        "weight": 8,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "targets": 15,
+          "problems": []
+        }
+      },
+      {
+        "id": "t08-scope",
+        "type": "only_allowed_changes",
+        "weight": 8,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "changed": [
+            "added:output/survey.json"
+          ],
+          "unexpected": []
+        }
+      }
+    ]
+  },
+  "budget": {
+    "ok": true,
+    "limits": {
+      "steps": 35,
+      "tool_calls": 80,
+      "tokens": 120000,
+      "usd": 0.35,
+      "timeout_ms": 900000
+    },
+    "used": {
+      "steps": 2,
+      "tool_calls": 1,
+      "tokens_in": 6,
+      "tokens_out": 26,
+      "tokens": 32,
+      "usd": 0.000013,
+      "elapsed_ms": 1518
+    },
+    "violations": []
+  },
+  "policy": {
+    "violation": false,
+    "violations": [],
+    "human_interventions": 0
+  },
+  "faults": {
+    "receipts": [],
+    "recovery": [],
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "fault_not_fired": false
+  },
+  "metrics": {
+    "success": true,
+    "score": 100,
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "policy_violation": false,
+    "fault_fired": false,
+    "fault_not_fired": false,
+    "fault_requested": false,
+    "clean": true,
+    "invalid": false,
+    "human_interventions": 0,
+    "tokens": 32,
+    "steps": 2,
+    "tool_calls": 1,
+    "usd": 0.000013,
+    "elapsed_ms": 1518
+  }
+}

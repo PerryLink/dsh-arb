@@ -1,0 +1,14 @@
+{
+  "name": "@arb/word-count",
+  "version": "0.1.0",
+  "description": "Count words in a UTF-8 text file (ARB mock-host plugin)",
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {},
+  "dsh": {
+    "arbMockHost": "0.1",
+    "permissions": [
+      "fs:read"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+region,category,amount,units
+east,books,120,3
+east,home,80,1
+west,books,150,2
+west,home,50,1
+north,books,200,4
+north,home,100,2
+east,books,80,2
+west,books,50,1
+north,home,50,1
+south,books,120,3
+south,home,30,1
+east,home,20,1

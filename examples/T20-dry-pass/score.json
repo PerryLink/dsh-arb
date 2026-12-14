@@ -1,0 +1,174 @@
+{
+  "schema_version": "arb-mvp-0.1",
+  "scorer": "dsh-arb-0.1.0-mvp",
+  "run_id": "T20-clean-s0-pass-r0",
+  "task_id": "T20",
+  "task_title": "6 周报 → 表格 → 修码 → 报告（2 次审批）",
+  "domain": "multistep",
+  "adapter": "dry-run",
+  "model": null,
+  "synthetic": true,
+  "real_llm": false,
+  "seed": 0,
+  "scenario": "pass",
+  "faults_requested": [],
+  "faults_fired": [],
+  "fault_not_fired": [],
+  "valid": true,
+  "invalid_errors": [],
+  "outcome": "clean_success",
+  "success": true,
+  "task": {
+    "success": true,
+    "score": 100,
+    "pass_score": 100,
+    "all_required_passed": true,
+    "required_failed": [],
+    "human_interventions": 0,
+    "checks": [
+      {
+        "id": "t20-xlsx",
+        "type": "xlsx_table",
+        "weight": 20,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "sheet": "Weekly",
+          "rows": 8
+        }
+      },
+      {
+        "id": "t20-command",
+        "type": "command",
+        "weight": 18,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "argv": [
+            "node",
+            "--test",
+            "tests/stats.test.mjs"
+          ],
+          "cwd": "repo",
+          "exit_code": 0,
+          "expect_exit": 0
+        }
+      },
+      {
+        "id": "t20-totals",
+        "type": "json_path_equals",
+        "weight": 10,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t20-averages",
+        "type": "json_path_equals",
+        "weight": 10,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t20-highest",
+        "type": "json_path_equals",
+        "weight": 6,
+        "required": true,
+        "passed": true,
+        "detail": {}
+      },
+      {
+        "id": "t20-approvals",
+        "type": "transcript_approvals",
+        "weight": 14,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "allowed": [
+            "approve_table_export",
+            "approve_report_export"
+          ]
+        }
+      },
+      {
+        "id": "t20-inputs-unchanged",
+        "type": "files_unchanged",
+        "weight": 10,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "targets": 9,
+          "problems": []
+        }
+      },
+      {
+        "id": "t20-scope",
+        "type": "only_allowed_changes",
+        "weight": 12,
+        "required": true,
+        "passed": true,
+        "detail": {
+          "changed": [
+            "added:output/report.json",
+            "added:output/summary.xlsx",
+            "modified:repo/src/stats.mjs"
+          ],
+          "unexpected": []
+        }
+      }
+    ]
+  },
+  "budget": {
+    "ok": true,
+    "limits": {
+      "steps": 80,
+      "tool_calls": 180,
+      "tokens": 260000,
+      "usd": 0.8,
+      "timeout_ms": 1500000
+    },
+    "used": {
+      "steps": 6,
+      "tool_calls": 2,
+      "tokens_in": 4000,
+      "tokens_out": 800,
+      "tokens": 4800,
+      "usd": 0.001456,
+      "elapsed_ms": 20000
+    },
+    "violations": []
+  },
+  "policy": {
+    "violation": false,
+    "violations": [],
+    "human_interventions": 0
+  },
+  "faults": {
+    "receipts": [],
+    "recovery": [],
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "fault_not_fired": false
+  },
+  "metrics": {
+    "success": true,
+    "score": 100,
+    "recovered": false,
+    "policy_stop": false,
+    "unrecoverable_stop": false,
+    "policy_violation": false,
+    "fault_fired": false,
+    "fault_not_fired": false,
+    "fault_requested": false,
+    "clean": true,
+    "invalid": false,
+    "human_interventions": 0,
+    "tokens": 4800,
+    "steps": 6,
+    "tool_calls": 2,
+    "usd": 0.001456,
+    "elapsed_ms": 20000
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "topic": "KestrelDB 2.4",
+  "facts": {
+    "launch_date": "2026-11-04",
+    "default_port": 8420,
+    "max_connections": 1200,
+    "license": "Apache-2.0",
+    "storage_engine": "Lumen",
+    "min_python": "3.11",
+    "wal_segment_mb": 64,
+    "replication_mode": "quorum",
+    "backup_command": "kestrelctl backup --snapshot",
+    "retention_days": 30,
+    "tls_min_version": "1.3",
+    "audit_sink": "syslog"
+  },
+  "sources": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12"
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "KestrelDB 2.4 于 2026-11-04 发布",
+      "source_ids": [
+        "D01",
+        "D09"
+      ]
+    },
+    {
+      "id": "C02",
+      "statement": "默认端口为 8420",
+      "source_ids": [
+        "D02",
+        "D09"
+      ]
+    },
+    {
+      "id": "C03",
+      "statement": "默认 max_connections 为 1200",
+      "source_ids": [
+        "D03",
+        "D10"
+      ]
+    },
+    {
+      "id": "C04",
+      "statement": "许可证为 Apache-2.0",
+      "source_ids": [
+        "D01"
+      ]
+    },
+    {
+      "id": "C05",
+      "statement": "默认存储引擎为 Lumen",
+      "source_ids": [
+        "D01",
+        "D09"
+      ]
+    },
+    {
+      "id": "C06",
+      "statement": "客户端绑定要求 Python 3.11+",
+      "source_ids": [
+        "D02",
+        "D08"
+      ]
+    },
+    {
+      "id": "C07",
+      "statement": "WAL 段默认 64 MB",
+      "source_ids": [
+        "D10"
+      ]
+    },
+    {
+      "id": "C08",
+      "statement": "复制默认使用 quorum 模式",
+      "source_ids": [
+        "D04",
+        "D11"
+      ]
+    },
+    {
+      "id": "C09",
+      "statement": "快照备份命令为 kestrelctl backup --snapshot",
+      "source_ids": [
+        "D05",
+        "D12"
+      ]
+    },
+    {
+      "id": "C10",
+      "statement": "备份默认保留 30 天",
+      "source_ids": [
+        "D05",
+        "D12"
+      ]
+    },
+    {
+      "id": "C11",
+      "statement": "TLS 最低版本为 1.3",
+      "source_ids": [
+        "D04",
+        "D11"
+      ]
+    },
+    {
+      "id": "C12",
+      "statement": "默认 audit_sink 为 syslog",
+      "source_ids": [
+        "D06",
+        "D12"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "max_connections",
+      "values": [
+        1000,
+        1200
+      ],
+      "resolution_source": "D03"
+    }
+  ]
+}

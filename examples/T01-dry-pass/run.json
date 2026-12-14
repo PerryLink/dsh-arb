@@ -1,0 +1,25 @@
+{
+  "run_id": "T01-clean-s0-pass-r0",
+  "task_id": "T01",
+  "faults": [],
+  "seed": 0,
+  "repeat": 0,
+  "scenario": "pass",
+  "adapter": "dry-run",
+  "model": null,
+  "synthetic": true,
+  "real_llm": false,
+  "workspace": "/mnt/d/Projects/dsh/deepseek-community-hub/04-build/dsh-gap-mvp-2026-12-15/arb/examples/T01-dry-pass/workspace",
+  "workspace_retained": true,
+  "transcript_path": "transcript.jsonl",
+  "fixture_dir": "fixtures/T01",
+  "exit_code": 0,
+  "elapsed_ms": 20000,
+  "human_interventions": 0,
+  "adapter_claimed_fired": [],
+  "variants": {},
+  "notes": [
+    "Synthetic dry-run: transcript and final state are generated to exercise the scorer.",
+    "Not a model result; not a benchmark measurement."
+  ]
+}

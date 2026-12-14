@@ -1,0 +1,54 @@
+order_id,region,category,amount,status,date
+ORD-1019,south,books,252.55,shipped,2026-11-19
+ORD-1034,north,books,320.54,shipped,2026-11-06
+ORD-2002,north,home,63.25,refunded,2026-11-11
+ORD-2008,west,books,142.75,refunded,2026-11-17
+ORD-2006,north,home,116.25,refunded,2026-11-15
+ORD-1035,south,books,302.35,paid,2026-11-07
+ORD-1022,north,electronics,363.37,shipped,2026-11-22
+ORD-1016,west,outdoor,436.54,shipped,2026-11-16
+ORD-1026,north,home,307.29,paid,2026-11-26
+ORD-1039,south,electronics,100.83,paid,2026-11-11
+ORD-1029,east,outdoor,201.06,paid,2026-11-01
+ORD-1032,west,outdoor,403.88,paid,2026-11-04
+ORD-1020,west,books,136.66,paid,2026-11-20
+ORD-1031, south , outdoor , 109.95 , shipped ,2026-11-03
+ORD-1010, north , home , 51.54 , shipped ,2026-11-10
+ORD-1030,north,outdoor,56.82,paid,2026-11-02
+ORD-1024,west,electronics,392.42,paid,2026-11-24
+ORD-2001,east,electronics,50.00,cancelled,2026-11-10
+ORD-1012,west,home,75.00,paid,2026-11-12
+ORD-1027,south,home,81.85,paid,2026-11-27
+ORD-1007,south,electronics,376.45,shipped,2026-11-07
+ORD-1014,north,outdoor,287.03,paid,2026-11-14
+ORD-1011,south,home,120.06,paid,2026-11-11
+ORD-1013,east,outdoor,344.83,shipped,2026-11-13
+ORD-1001,east,books,255.91,paid,2026-11-01
+ORD-1001,east,books,155.91,shipped,2026-11-01
+ORD-1003,south,books,539.29,paid,2026-11-03
+ORD-2004,west,books,89.75,refunded,2026-11-13
+ORD-1004,west,books,10.92,shipped,2026-11-04
+ORD-1004,west,books,113.92,paid,2026-11-04
+ORD-1009,east,home,348.97,paid,2026-11-09
+ORD-1002,north,books,99.09,paid,2026-11-02
+ORD-1033,east,books,287.08,paid,2026-11-05
+ORD-1018, north , books , 20.70 , paid ,2026-11-18
+ORD-1015,south,outdoor,354.34,paid,2026-11-15
+ORD-1038,north,electronics,72.01,paid,2026-11-10
+ORD-1005,east,electronics,329.78,paid,2026-11-05
+ORD-1005,east,electronics,433.78,paid,2026-11-05
+ORD-1017,east,books,18.82,paid,2026-11-17
+ORD-1028,west,home,249.33,shipped,2026-11-28
+ORD-1021,east,electronics,386.08,paid,2026-11-21
+ORD-2005,east,electronics,103.00,cancelled,2026-11-14
+ORD-2003,south,outdoor,76.50,cancelled,2026-11-12
+ORD-1008,west,electronics,33.72,paid,2026-11-08
+ORD-2007,south,outdoor,129.50,cancelled,2026-11-16
+ORD-1037,east,electronics,219.58,shipped,2026-11-09
+ORD-1002,north,books,200.09,paid,2026-11-02
+ORD-1040,west,electronics,61.66,shipped,2026-11-12
+ORD-1006,north,electronics,322.48,paid,2026-11-06
+ORD-1025,east,home,181.50,shipped,2026-11-25
+ORD-1036,west,books,261.27,paid,2026-11-08
+ORD-1003, south , books , 437.29 , paid ,2026-11-03
+ORD-1023,south,electronics,74.17,paid,2026-11-23
