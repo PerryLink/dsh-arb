@@ -1,6 +1,6 @@
 # DSH-ARB — Agent Reliability Bench MVP（`0.1.0-mvp`）
 
-> **发布状态（2026-12-15）**：GitHub https://github.com/PerryLink/dsh-arb · npm https://www.npmjs.com/package/dsh-arb-mvp（0.1.0-mvp）。本文中“未发布/未 push”是 MVP 定稿时的历史表述；发布后状态以本行为准。
+> **发布状态（2026-12-15）**：GitHub https://github.com/PerryLink/dsh-arb 已发布（tag v0.1.0-mvp）；npm https://www.npmjs.com/package/dsh-arb-mvp 尚未发布（首版 bootstrap 需要有效 npm token 或网页手动发布；OIDC 需包已存在）。本文中“未发布/未 push”是 MVP 定稿时的历史表述。
 
 
 > **非官方社区项目**，与 DeepSeek 无关联、未获官方背书。本目录是 `04-build/dsh-gap-mvp-2026-12-15/` 的 **DSH-ARB 可运行 MVP**：20 个真实 DSH 工作流任务 × 6 类可组合故障注入 × 确定性评分器 × dry-run / 真实 `dsh headless` runner。**未发布、未 push**。
