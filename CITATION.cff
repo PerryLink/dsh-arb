@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use DSH-ARB, please cite this MVP release."
+title: "DSH-ARB: DeepSeek Harness Agent Reliability Benchmark (MVP)"
+type: software
+version: 0.1.0-mvp
+date-released: 2026-12-15
+license: MIT
+authors:
+  - family-names: PerryLink
+    given-names: ""
+repository-code: "https://github.com/PerryLink/dsh-arb"
+url: "https://github.com/PerryLink/dsh-arb"
+abstract: "20 DSH workflow tasks x 6 composable fault classes with a deterministic scorer and a real DSH headless harness runner. Results marked real_llm=false use a scripted mock model and are not model-capability scores."
