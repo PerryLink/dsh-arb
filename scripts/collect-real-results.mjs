@@ -48,7 +48,7 @@ for (const name of dirs) {
     },
     source: 'real-dsh-headless-scripted-model',
     real_llm: false,
-    note: 'Real DSH 0.3.0-rc.2 headless harness run; model completions scripted by @deepseek-ai/dsh-llm-mock-server; zero API spend; NOT a model capability measurement.',
+    note: 'Real DSH 0.3.0-rc.3 headless harness run; model completions scripted by @deepseek-ai/dsh-llm-mock-server; zero API spend; NOT a model capability measurement.',
   })
   scores.push(score)
 }

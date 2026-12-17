@@ -7,8 +7,8 @@
   "disclaimer": "Unofficial community benchmark MVP. Not affiliated with or endorsed by DeepSeek. No real LLM results are claimed.",
   "pins": {
     "dsh": {
-      "version": "0.3.0-rc.2",
-      "commit": "5cbf6b8d614020bb10f4c1343b0f26c61a40767f",
+      "version": "0.3.0-rc.3",
+      "commit": "d87fa15ef2c744cab21b4684eb7bd3d882c36a39",
       "checkout": "/home/yy/deepseek-harness",
       "profile": "headless",
       "profile_bundles": [
@@ -16,7 +16,7 @@
         "@deepseek-ai/dsh-headless"
       ],
       "headless_entry": "apps/cli/lib/bin.js",
-      "note": "Version/commit observed from the local checkout on 2026-12-14; rerun pins before any external comparison."
+      "note": "Version/commit observed from the local checkout on 2026-12-17 (DSH 0.3.0-rc.3); rerun pins before any external comparison."
     },
     "runtime": {
       "node": "v24.22.3",
@@ -37,7 +37,7 @@
     },
     "mock_model": {
       "package": "@deepseek-ai/dsh-llm-mock-server",
-      "version": "0.3.0-rc.2",
+      "version": "0.3.0-rc.3",
       "path": "/home/yy/deepseek-harness/packages/test-support/llm-mock-server/lib/index.js",
       "used_for": "real dsh headless harness smoke (scripted model, not a capability measurement)"
     },

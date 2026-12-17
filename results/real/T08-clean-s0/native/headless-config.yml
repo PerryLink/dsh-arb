@@ -36,7 +36,7 @@
     fallbackMaxWords: 5
     fallbackMaxBytes: 40
     maxTitleBytes: 80
-# == @deepseek-ai/dsh-base, patched by /mnt/d/Projects/dsh/deepseek-community-hub/04-build/dsh-gap-mvp-2026-12-15/arb/results/real/T08-clean-s0/native/headless-overlay.yml
+# == @deepseek-ai/dsh-base, patched by /mnt/d/Projects/dsh/_work/dsh-arb/results/real/T08-clean-s0/native/headless-overlay.yml
 - id: session-title-llm
   name: '@deepseek-ai/dsh-session-title-first-prompt-llm'
   config:
@@ -128,14 +128,14 @@
   config:
     writeEveryEvents: 200
     writeIntervalMs: 5000
-# == @deepseek-ai/dsh-base, patched by /mnt/d/Projects/dsh/deepseek-community-hub/04-build/dsh-gap-mvp-2026-12-15/arb/results/real/T08-clean-s0/native/headless-overlay.yml
+# == @deepseek-ai/dsh-base, patched by /mnt/d/Projects/dsh/_work/dsh-arb/results/real/T08-clean-s0/native/headless-overlay.yml
 - id: otel
   name: '@deepseek-ai/dsh-otel'
   disabled: true
 - id: session-telemetry-otel
   name: '@deepseek-ai/dsh-session-telemetry-otel'
   config:
-    mode: !!js process.env.DSH_TELEMETRY_MODE || 'FEEDBACK_ONLY'
+    mode: FEEDBACK_ONLY
     shutdownTimeoutMillis: 3000
     maxRequestBytes: 4000000
     exporter:

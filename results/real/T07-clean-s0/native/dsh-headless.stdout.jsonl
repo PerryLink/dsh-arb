@@ -1,11 +1,11 @@
-{"type":"session","sessionId":"session-20a96c19-bb75-4938-ae74-783713db68fb","cwd":"/mnt/d/Projects/dsh/deepseek-community-hub/04-build/dsh-gap-mvp-2026-12-15/arb/results/real/T07-clean-s0/workspace"}
+{"type":"session","sessionId":"session-7a70ccc9-c907-41a5-8e7b-f45bd0dbfdf3","cwd":"/mnt/d/Projects/dsh/_work/dsh-arb/results/real/T07-clean-s0/workspace"}
 {"type":"status","phase":"turn_start","turn":1}
 {"type":"status","phase":"step_start","turn":1,"step":1}
 {"type":"tool_call","callId":"mock-call-1","tool":"write","input":{"file_path":"output/answer.json","content":"{\n  \"question\": \"Which component owns the retry budget, which config key sets it, what is its default value in v0.3.0-rc.2, and which release introduced that default?\",\n  \"answer\": {\n    \"component\": \"scheduler\",\n    \"config_key\": \"queue.retryBudget\",\n    \"default_value\": 12,\n    \"introduced_in\": \"v0.3.0-rc.2\"\n  },\n  \"evidence_chain\": [\n    \"D02\",\n    \"D05\",\n    \"D09\",\n    \"D14\"\n  ],\n  \"conflicts\": [\n    {\n      \"topic\": \"default_value\",\n      \"values\": {\n        \"D09\": 12,\n        \"D11\": 8\n      },\n      \"resolution_source\": \"D14\"\n    }\n  ]\n}\n"}}
-{"type":"tool_result","callId":"mock-call-1","status":"completed","result":"<path>/mnt/d/Projects/dsh/deepseek-community-hub/04-build/dsh-gap-mvp-2026-12-15/arb/results/real/T07-clean-s0/workspace/output/answer.json</path>\n<type>file</type>\n<content>\nCreated file\n</content>"}
+{"type":"tool_result","callId":"mock-call-1","status":"completed","result":"<path>/mnt/d/Projects/dsh/_work/dsh-arb/results/real/T07-clean-s0/workspace/output/answer.json</path>\n<type>file</type>\n<content>\nCreated file\n</content>"}
 {"type":"status","phase":"step_end","turn":1,"step":1,"usage":{"inputTokens":3,"outputTokens":2,"totalTokens":5}}
 {"type":"status","phase":"step_start","turn":1,"step":2}
 {"type":"text","text":"Wrote output/answer.json"}
 {"type":"status","phase":"step_end","turn":1,"step":2,"usage":{"inputTokens":3,"outputTokens":24,"totalTokens":27}}
 {"type":"status","phase":"turn_end","turn":1,"reason":{"kind":"completed"}}
-{"type":"final","sessionId":"session-20a96c19-bb75-4938-ae74-783713db68fb","reason":{"kind":"completed"},"text":"Wrote output/answer.json"}
+{"type":"final","sessionId":"session-7a70ccc9-c907-41a5-8e7b-f45bd0dbfdf3","reason":{"kind":"completed"},"text":"Wrote output/answer.json"}

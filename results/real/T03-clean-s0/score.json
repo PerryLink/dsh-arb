@@ -85,7 +85,7 @@
       "tokens_out": 18,
       "tokens": 24,
       "usd": 0.000009,
-      "elapsed_ms": 1584
+      "elapsed_ms": 1642
     },
     "violations": []
   },
@@ -119,6 +119,6 @@
     "steps": 2,
     "tool_calls": 1,
     "usd": 0.000009,
-    "elapsed_ms": 1584
+    "elapsed_ms": 1642
   }
 }

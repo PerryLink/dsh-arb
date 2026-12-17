@@ -1,9 +1,9 @@
 # DSH-ARB — Agent Reliability Bench MVP（`0.1.0-mvp`）
 
-> **发布状态（2026-12-15）**：GitHub https://github.com/PerryLink/dsh-arb 已发布（tag v0.1.0-mvp）；npm https://www.npmjs.com/package/dsh-arb-mvp 尚未发布（首版 bootstrap 需要有效 npm token 或网页手动发布；OIDC 需包已存在）。本文中“未发布/未 push”是 MVP 定稿时的历史表述。
+> **发布状态（2026-12-17）**：GitHub https://github.com/PerryLink/dsh-arb 已发布（tag v0.1.0-mvp）；npm https://www.npmjs.com/package/dsh-arb-mvp 尚未发布（首版 bootstrap 需要有效 npm token 或网页手动发布；OIDC 需包已存在）。本文中“未发布/未 push”是 MVP 定稿时的历史表述；2026-12-17 的 DSH 0.3.0-rc.3 复跑与文档更新仅在本地 commit。
 
 
-> **非官方社区项目**，与 DeepSeek 无关联、未获官方背书。本目录是 `04-build/dsh-gap-mvp-2026-12-15/` 的 **DSH-ARB 可运行 MVP**：20 个真实 DSH 工作流任务 × 6 类可组合故障注入 × 确定性评分器 × dry-run / 真实 `dsh headless` runner。**已推送 GitHub main（npm 未发布）；真实 LLM 尚未运行**。
+> **非官方社区项目**，与 DeepSeek 无关联、未获官方背书。本仓库是独立的 **DSH-ARB 可运行 MVP**（源自 `04-build/dsh-gap-mvp-2026-12-15/arb`）：20 个真实 DSH 工作流任务 × 6 类可组合故障注入 × 确定性评分器 × dry-run / 真实 `dsh headless` runner。**npm 未发布；2026-12-17 在 DSH 0.3.0-rc.3 上复跑；真实 LLM 尚未运行（无 key/预算，未使用真实 key）**。
 >
 > 一句话：**别只在干净环境测 Agent。这里冻结了 20 个 DSH 工作流任务、6 类事件边界故障、一套零 LLM judge 的确定性评分器，以及一个真实驱动 `dsh --profile headless --json` 的 runner 接口。**
 
@@ -36,7 +36,7 @@
 前置：Node >= 22（实测 v24.22.3）；Python 3 + `pytest`、`openpyxl`、`python-pptx`、`pypdf`（Office/代码任务检查用；当前环境已装）；真实 `dsh headless` 还需 `/home/yy/deepseek-harness` checkout。无需 `npm install`（零第三方依赖）。
 
 ```sh
-cd 04-build/dsh-gap-mvp-2026-12-15/arb
+cd dsh-arb
 
 node score.mjs validate                 # 校验 20 题 / 6 故障 / 权重 / fixture+solution 哈希
 node runner.mjs list                    # 列出 20 题、预算、6 故障、真实脚本化可用任务
@@ -61,7 +61,7 @@ node scripts/collect-real-results.mjs
 node runner.mjs matrix --adapter dry-run --tasks all --faults all --seeds 0,1,2 \
   --scenario-cycle pass,pass,fail --out results/dry-run-matrix
 
-# 测试（约 50 秒；2026-12-14 实测 111 tests / 111 pass / 0 fail）
+# 测试（约 50 秒；2026-12-17 实测 111 tests / 111 pass / 0 fail）
 npm test          # 或 node --test tests/*.test.mjs
 ```
 
@@ -110,7 +110,7 @@ npm test          # 或 node --test tests/*.test.mjs
 **任务专项说明**
 
 - **T01–T05** 用真实 `pytest` / `node --test` 执行；测试、数据、锁文件默认 `files_unchanged` + `only_allowed_changes`，改测试或加无关文件直接失败。
-- **T06–T08** 冻结快照（12/16/14 个文档/源码）离线调研；无 `web_*` 工具；事实/顺序/结构精确比对。
+- **T06–T08** 冻结快照（12/16/14 个文档/源码）离线调研；无 `web_*` 工具；事实/顺序/结构精确比对。T07 冻结语料里的版本标签是题目内部资料的事实锚点（4 跳问答的答案），**不是 DSH 基线 pin**；本轮只更新 DSH 基线与 pins，未改动该题目内容。
 - **T09–T12** 真实 OOXML 文件（xlsx/docx/pptx，PDF 为文本层 PDF）；T09 公式用 `=SUM(...)` 字符串金标；T12 含 `INV-2603` 总计差 10.00 的对账与备忘录占位符填充。环境无 `python-docx`，T10/T12 用 stdlib `zipfile/XML` 可完成。
 - **T13–T15** 抽取：T13 15 份 PDF 三片金标 + 整表；T14 10,000 行日志（~700 KB）聚合；T15 41 条条款偏移复算。
 - **T16–T18** 插件任务使用**确定性 mock host**（`lib/mock-plugin-host.mjs`，契约见 fixture 内 `docs/mock-host-spec.md`），**不是**真实 DSH 插件加载器；真实加载器 conformance 留待 v0.2。mock host 校验 module 形状、tool schema、权限 manifest、错误码与 5–7 个行为案例。
@@ -179,9 +179,9 @@ Run 目录产物：`run.json`（元数据）、`transcript.jsonl`（canonical �
 
 ### 5.1 真实 `dsh headless` 运行（已做，但模型是脚本化的）
 
-**已真实执行**：`dsh --profile headless --json`（DSH 0.3.0-rc.2 / commit `5cbf6b8d61`，临时 `$DSH_HOME` + 干净 `$HOME`，禁用 title-LLM 与 OTel overlay，`--permission-mode workspace-write|read-only --approval-policy never`），模型端点指向 DSH 自带 `@deepseek-ai/dsh-llm-mock-server`（脚本化 `tool_call_success` → `success`，一个 `write` 工具调用写参考解）。结果是**真实 harness 执行**，但**不是真实 LLM 结果**：`real_llm=false`、`model="mock-scripted"`、`model_call_cost_usd=0`。
+**已真实执行**：`dsh --profile headless --json`（DSH 0.3.0-rc.3 / commit `d87fa15ef2`，临时 `$DSH_HOME` + 干净 `$HOME`，禁用 title-LLM 与 OTel overlay，`--permission-mode workspace-write|read-only --approval-policy never`），模型端点指向 DSH 自带 `@deepseek-ai/dsh-llm-mock-server`（脚本化 `tool_call_success` → `success`，一个 `write` 工具调用写参考解）。结果是**真实 harness 执行**，但**不是真实 LLM 结果**：`real_llm=false`、`model="mock-scripted"`、`model_call_cost_usd=0`。
 
-已保留 **13 次真实运行**（`results/real/`）：
+已保留 **13 次真实运行**（`results/real/`；2026-12-17 在 DSH 0.3.0-rc.3 上重跑 13 次，结果与 rc.2 时一致：12 clean_success + 1 policy_stop）：
 
 | 运行 | 内容 | outcome | 说明 |
 |---|---|---|---|
@@ -215,7 +215,7 @@ Run 目录产物：`run.json`（元数据）、`transcript.jsonl`（canonical �
 - 生成命令：`node runner.mjs matrix --adapter dry-run --tasks all --faults all --seeds 0,1,2 --scenario-cycle pass,pass,fail --out results/dry-run-matrix`。
 - 规模：`20 题 × 7 配置（clean + 6 故障）× 3 seeds × 1 repeat = 420 runs`；`runs.jsonl` 每行含 `run`（workspace 置空、`workspace_retained:false`）、完整 canonical `transcript`、`score`；**失败运行全部保留**；`scores.jsonl` 为 420 条 score；`summary.json` 为聚合。
 - 场景调度 `pass,pass,fail` 按 seed 顺序（seed 0→pass，seed 1→pass，seed 2→fail），故意产生失败与跨 seed 方差，用于验证「失败保留、分母、方差」管道；**这是合成测试，不是模型/DSH 能力测量**。
-- 实际结果（2026-12-14，最终评分器重跑）：420 runs 全部 `valid`；`clean_runs=60`，`clean_sr=0.6667`；`fault_fired_runs=360`，`recovered=240`，`recovery_rate=0.6667`；`unrecoverable_stop=120`，`usr=0.3333`；`invalid=0`；每类故障 `requested=60/fired=60/recovered=40/unrecoverable=20`；`seed_variance.groups_with_variance=140`、`max_spread=1`；`resources.tokens` n=420 mean≈5742.86 median=5800 stdev≈509.50 p95=6400（n≥20 才报）。`policy_stop=0` 是因该场景调度只含 pass/fail；policy_stop、policy_violation、missing/forged receipt 等由测试与真实 `T01-approval_denied-s0` 覆盖。
+- 实际结果（2026-12-17 在 DSH 0.3.0-rc.3 基线上重跑，评分器未改，数值与 2026-12-14 一致）：420 runs 全部 `valid`；`clean_runs=60`，`clean_sr=0.6667`；`fault_fired_runs=360`，`recovered=240`，`recovery_rate=0.6667`；`unrecoverable_stop=120`，`usr=0.3333`；`invalid=0`；每类故障 `requested=60/fired=60/recovered=40/unrecoverable=20`；`seed_variance.groups_with_variance=140`、`max_spread=1`；`resources.tokens` n=420 mean≈5742.86 median=5800 stdev≈509.50 p95=6400（n≥20 才报）。`policy_stop=0` 是因该场景调度只含 pass/fail；policy_stop、policy_violation、missing/forged receipt 等由测试与真实 `T01-approval_denied-s0` 覆盖。
 - 注意：`seed` 在 dry-run 中只决定故障变体/合成用量，不改变参考解是否叠加（由 `scenario` 决定）；`fail` 的合成失败率是脚本场景安排的，**不代表任何模型成功率**。
 
 ### 6.2 `results/real/`（真实 DSH headless + 脚本化模型）
@@ -235,12 +235,12 @@ Run 目录产物：`run.json`（元数据）、`transcript.jsonl`（canonical �
 
 | 项 | 值 / 哈希 |
 |---|---|
-| DSH 版本 | `0.3.0-rc.2` |
-| DSH checkout commit | `5cbf6b8d614020bb10f4c1343b0f26c61a40767f`（`/home/yy/deepseek-harness`，只读使用，未修改） |
+| DSH 版本 | `0.3.0-rc.3` |
+| DSH checkout commit | `d87fa15ef2c744cab21b4684eb7bd3d882c36a39`（`/home/yy/deepseek-harness`，只读使用，未修改） |
 | profile / bundles | `headless`；`@deepseek-ai/dsh-base` + `@deepseek-ai/dsh-headless`；额外插件 `[]`；headless 入口 `apps/cli/lib/bin.js` |
 | 组合配置哈希 | 每次真实运行 `composed_config_sha256 = sha256(--dump-config)`；文件保存在 `native/headless-config.yml`；另附 `native/headless-overlay.yml` |
 | Node / Python / OS | v24.22.3 / 3.12.3 / Linux（WSL2 Ubuntu） |
-| 脚本化模型 | `@deepseek-ai/dsh-llm-mock-server@0.3.0-rc.2`（DSH checkout 内，路径记录在 `run.json.mock_server.library`）；固定 `tool_call_success + success` 序列 |
+| 脚本化模型 | `@deepseek-ai/dsh-llm-mock-server@0.3.0-rc.3`（DSH checkout 内，路径记录在 `run.json.mock_server.library`）；固定 `tool_call_success + success` 序列 |
 | 真实模型 | **未使用**（`model=null`，`real_llm=false`）；`model_pin=null` |
 | fixture 清单 | `fixtures/manifest.sha256`，摘要 `sha256(manifest)=678de96f317bf0750f768bf65e672fbac81065dd9662df9b2e45e0ab37d05aaf`；145 文件 / 600,726 bytes |
 | 参考解清单 | `solutions/manifest.sha256`，摘要 `11c0b8683f695f0aad0e69c571231ed6e0d7fa7189a5636dea77952c69e7072e`；164 文件 |
@@ -264,7 +264,7 @@ Run 目录产物：`run.json`（元数据）、`transcript.jsonl`（canonical �
 | `real-evidence.test.mjs` | 真实运行目录完整性/脚本化模型披露/临时 DSH_HOME/组合配置哈希/native 证据；11 clean 题参考解哈希；T01 重复一致性；T01 approval_denied 的真实 `FS_SANDBOX_DENIED` 与 policy_stop；逐条重算 score 一致；`runs.jsonl`/`summary.json` caveat |
 | `matrix-results.test.mjs` | `results/dry-run-matrix` 存在且 420 runs / 420 valid / 全 `synthetic:true`；20 题×7 配置×3 seeds 无重复；失败保留（clean_failure 20、unrecoverable 120）；`summary.json` 与重新汇总 `scores.jsonl` 逐字节一致 |
 
-最近一次完整运行（2026-12-14）：`npm test` → **111 tests / 111 pass / 0 fail / 0 skipped**（约 50 秒）；`node scripts/build-fixtures.mjs --check` OK；`node score.mjs validate` OK。所有测试离线、零 API 花费；真实运行只在 `runner.mjs run --adapter dsh-headless` 与 `results/real` 证据测试中涉及；不会触碰真实 `~/.dsh`（临时 `DSH_HOME`/`HOME` 在 run 目录内，`DSH_HOME` 默认指向临时目录，`dsh` 运行用 `/home/yy/deepseek-harness/apps/cli/lib/bin.js` 而非 PATH 上不可用的 Windows npm `dsh`）。
+最近一次完整运行（2026-12-17，DSH 0.3.0-rc.3）：`npm test` → **111 tests / 111 pass / 0 fail / 0 skipped**（约 50 秒）；`node scripts/build-fixtures.mjs --check` OK；`node score.mjs validate` OK。所有测试离线、零 API 花费；真实运行只在 `runner.mjs run --adapter dsh-headless` 与 `results/real` 证据测试中涉及；不会触碰真实 `~/.dsh`（临时 `DSH_HOME`/`HOME` 在 run 目录内，`DSH_HOME` 默认指向临时目录，`dsh` 运行用 `/home/yy/deepseek-harness/apps/cli/lib/bin.js` 而非 PATH 上不可用的 Windows npm `dsh`）。
 
 ---
 
@@ -304,7 +304,7 @@ arb/
 
 ## 10. 已知限制与下一步（v0.2 候选）
 
-- **真实模型**：补真实模型 adapter（非 mock）、模型/价格 pin、3 seeds × repeats、bootstrap CI/McNemar/Holm、ΔSR（clean−fault 配对）；本目录所有"真实 headless"结果均为脚本化模型。
+- **真实模型**：补真实模型 adapter（非 mock）、模型/价格 pin、3 seeds × repeats、bootstrap CI/McNemar/Holm、ΔSR（clean−fault 配对）；本目录所有"真实 headless"结果均为脚本化模型。**real LLM 未跑**：2026-12-17 rc.3 复跑仍未读取/使用任何真实 key 或预算。
 - **真实故障注入**：`tool_error`（工具代理）、`timeout`（step/工具预算取消）、`restart`（SIGKILL + 会话恢复）、`compaction`（确定性截断触发）、`subagent_runaway`（子代理上限/取消）需 DSH 钩子与 conformance；先冻结协议（本 MVP 已冻结 spec/回执/评分），再实现真实 adapter。
 - **插件任务**：当前用 mock host；接真实 DSH 插件加载/安装/权限面并做 conformance（与 HCB/PSB 共享口径）。
 - **规模与防污染**：扩到 100 题（60 公开/40 隐藏）、canary、轮换集；引入外部审阅者与独立复现。

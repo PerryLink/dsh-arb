@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
-import { cpSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs'
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { SUPPORTED_CHECK_TYPES, validateArb, validateTranscriptEvents, validateReceipts } from '../score.mjs'
@@ -15,6 +15,18 @@ test('tasks.json and faults.json validate cleanly (20 tasks, 6 faults, hashes, w
   assert.equal(arb.tasksDoc.tasks.length, 20)
   assert.equal(arb.faultsDoc.faults.length, 6)
   assert.deepEqual([...arb.tasks.keys()], Array.from({ length: 20 }, (_, i) => `T${String(i + 1).padStart(2, '0')}`))
+  // rc.3 baseline pins and docs.
+  assert.equal(arb.tasksDoc.pins.dsh.version, '0.3.0-rc.3')
+  assert.equal(arb.tasksDoc.pins.dsh.commit, 'd87fa15ef2c744cab21b4684eb7bd3d882c36a39')
+  assert.equal(arb.tasksDoc.pins.mock_model.version, '0.3.0-rc.3')
+  const readme = readFileSync(join(ARB_ROOT, 'README.md'), 'utf8')
+  assert.match(readme, /0\.3\.0-rc\.3/)
+  assert.doesNotMatch(readme, /0\.3\.0-rc\.2/)
+  assert.match(readme, /真实 LLM 尚未运行/)
+  assert.match(readme, /real_llm=false/)
+  const pinsText = JSON.stringify(arb.tasksDoc.pins)
+  assert.match(pinsText, /"real_llm_called":false/)
+  assert.match(pinsText, /"billed_usd_actual":0/)
 })
 
 test('all required task workflow domains are covered', () => {

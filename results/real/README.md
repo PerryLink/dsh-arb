@@ -1,7 +1,7 @@
 # Real DSH headless runs (scripted model, zero cost)
 
 This directory contains **real** `dsh --profile headless --json` executions
-(DSH `0.3.0-rc.2`, commit `5cbf6b8d614020bb10f4c1343b0f26c61a40767f`, temp `DSH_HOME`)
+(DSH `0.3.0-rc.3`, commit `d87fa15ef2c744cab21b4684eb7bd3d882c36a39`, temp `DSH_HOME`)
 with model completions scripted by `@deepseek-ai/dsh-llm-mock-server`:
 
 - `real_llm=false`, `model="mock-scripted"`, billed USD = 0. No real LLM was called.

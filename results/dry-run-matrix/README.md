@@ -12,7 +12,7 @@ node runner.mjs matrix --adapter dry-run --tasks all --faults all --seeds 0,1,2 
 - **Failure retention**: all runs are kept, including 20 `clean_failure` and 120 `unrecoverable_stop` runs. `runs.jsonl` contains `run` (workspace stripped), the complete canonical `transcript`, and `score`; `scores.jsonl` has one score per run.
 - **Seed cycle**: `pass,pass,fail` maps seed 0 → pass, seed 1 → pass, seed 2 → fail. Failures and seed variance are deliberately scheduled to exercise the scorer/summary pipeline; **the rates below are not estimates of any model or DSH capability**.
 
-Observed (2026-12-14 final scorer):
+Observed (2026-12-17 rerun on the DSH 0.3.0-rc.3 baseline; scorer unchanged, numbers identical to 2026-12-14):
 
 | metric | value |
 |---|---|
