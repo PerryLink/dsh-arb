@@ -1,9 +1,9 @@
-# DSH-ARB — Agent Reliability Bench MVP（`0.1.0-mvp`）
+# DSH-ARB — Agent Reliability Bench MVP（`0.1.1-mvp`）
 
-> **发布状态（2026-12-17）**：GitHub https://github.com/PerryLink/dsh-arb 已发布（tag v0.1.0-mvp）；npm https://www.npmjs.com/package/dsh-arb-mvp 尚未发布（首版 bootstrap 需要有效 npm token 或网页手动发布；OIDC 需包已存在）。本文中“未发布/未 push”是 MVP 定稿时的历史表述；2026-12-17 的 DSH 0.3.0-rc.3 复跑与文档更新仅在本地 commit。
+> **发布状态（2026-12-21）**：GitHub https://github.com/PerryLink/dsh-arb 已发布（最新 tag v0.1.1-mvp）；npm https://www.npmjs.com/package/dsh-arb-mvp 已发布（2026-12-21 bootstrap）。本文中“未发布/未 push”是 MVP 定稿时的历史表述。
 
 
-> **非官方社区项目**，与 DeepSeek 无关联、未获官方背书。本仓库是独立的 **DSH-ARB 可运行 MVP**（源自 `04-build/dsh-gap-mvp-2026-12-15/arb`）：20 个真实 DSH 工作流任务 × 6 类可组合故障注入 × 确定性评分器 × dry-run / 真实 `dsh headless` runner。**npm 未发布；2026-12-17 在 DSH 0.3.0-rc.3 上复跑；真实 LLM 尚未运行（无 key/预算，未使用真实 key）**。
+> **非官方社区项目**，与 DeepSeek 无关联、未获官方背书。本仓库是独立的 **DSH-ARB 可运行 MVP**（源自 `04-build/dsh-gap-mvp-2026-12-15/arb`）：20 个真实 DSH 工作流任务 × 6 类可组合故障注入 × 确定性评分器 × dry-run / 真实 `dsh headless` runner。**npm 已发布 0.1.1-mvp（2026-12-21 bootstrap）；2026-12-17 在 DSH 0.3.0-rc.3 上复跑；真实 LLM 尚未运行（无 key/预算，未使用真实 key）**。
 >
 > 一句话：**别只在干净环境测 Agent。这里冻结了 20 个 DSH 工作流任务、6 类事件边界故障、一套零 LLM judge 的确定性评分器，以及一个真实驱动 `dsh --profile headless --json` 的 runner 接口。**
 

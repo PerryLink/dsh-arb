@@ -1,6 +1,6 @@
 {
   "name": "dsh-arb-mvp",
-  "version": "0.1.0-mvp",
+  "version": "0.1.1-mvp",
   "private": false,
   "type": "module",
   "description": "DSH-ARB (Agent Reliability Bench) MVP: 20 real DSH workflow tasks, 6 composable fault classes, deterministic scorer, dry-run and real dsh-headless runner",
