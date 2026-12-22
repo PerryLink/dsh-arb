@@ -45,4 +45,4 @@ jobs:
             echo "::warning::npm package $name does not exist yet; skipping publish. Bootstrap it once and configure Trusted Publishing."
           fi
       - if: steps.npm_exists.outputs.exists == 'true'
-        run: npm publish --access public --provenance
+        run: npm publish --access public --provenance --tag latest
