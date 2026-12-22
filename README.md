@@ -9,6 +9,10 @@
 
 ---
 
+<!-- automd:npm-downloads -->
+> npm 累计下载量：**320**（2026-12-21 至 2026-12-21，[官方 API 核验](https://api.npmjs.org/downloads/point/2026-12-21:2026-12-21/dsh-arb-mvp)；npm 官方口径，含 CI/镜像/爬虫）
+<!-- /automd:npm-downloads -->
+
 ## 0. 空白确认与定位
 
 依据本仓研究（2026-12-14）：
