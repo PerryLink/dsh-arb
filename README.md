@@ -1,4 +1,4 @@
-# DSH-ARB — Agent Reliability Bench MVP（`0.1.2-mvp`）
+# DSH-ARB — Agent Reliability Bench MVP（`0.1.3-mvp`）
 
 > **发布状态（2026-12-21）**：GitHub https://github.com/PerryLink/dsh-arb 已发布（最新 tag v0.1.2-mvp）；npm https://www.npmjs.com/package/dsh-arb-mvp 已发布（2026-12-21 bootstrap）。本文中“未发布/未 push”是 MVP 定稿时的历史表述。
 
