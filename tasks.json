@@ -64,7 +64,7 @@
       2
     ],
     "license": {
-      "code": "MIT",
+      "code": "Apache-2.0",
       "tasks_and_data": "CC-BY-4.0",
       "status": "workspace-local MVP, not published"
     }

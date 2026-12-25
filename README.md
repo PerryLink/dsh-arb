@@ -321,6 +321,6 @@ arb/
 
 ## 11. 许可、独立性与安全
 
-- 代码 MIT（`LICENSE`）；任务定义、fixtures、金标数据拟以 CC-BY-4.0 发布；全部原创，无第三方题目/数据。
+- 代码 Apache-2.0（`LICENSE`）；任务定义、fixtures、金标数据以 CC-BY-4.0 发布（见 `NOTICE`）；全部原创，无第三方题目/数据。
 - **非官方**：不代表 DeepSeek，不使用"官方/合作"表述；不卖排名；无付费榜。
 - 安全：测试只用临时目录与 mock 服务；真实 `~/.dsh` 只读且实际未读；临时 `DSH_HOME`/`HOME` 在 run 目录；`runner.mjs` 真实 adapter 只连接 loopback `127.0.0.1` 的 mock server；不保存任何真实密钥（mock key 为 `mock-key`）；无真实用户数据。

@@ -4,7 +4,7 @@
   "private": false,
   "type": "module",
   "description": "DSH-ARB (Agent Reliability Bench) MVP: 20 real DSH workflow tasks, 6 composable fault classes, deterministic scorer, dry-run and real dsh-headless runner",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "engines": {
     "node": ">=24.9.0 <25"
   },
@@ -45,6 +45,7 @@
     "score.mjs",
     "README.md",
     "LICENSE",
+    "NOTICE",
     "results",
     "examples",
     "tests"

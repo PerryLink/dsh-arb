@@ -156,7 +156,7 @@ const pins = {
     note: 'Placeholder used only for USD budget arithmetic in this MVP; no paid model calls were made. Replace with the provider price sheet (and record actual spend) before any real-model run.',
   },
   seeds: [0, 1, 2],
-  license: { code: 'MIT', tasks_and_data: 'CC-BY-4.0', status: 'workspace-local MVP, not published' },
+  license: { code: 'Apache-2.0', tasks_and_data: 'CC-BY-4.0', status: 'workspace-local MVP, not published' },
 }
 
 const tasksDoc = {

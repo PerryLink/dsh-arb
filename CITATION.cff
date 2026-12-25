@@ -4,7 +4,7 @@ title: "DSH-ARB: DeepSeek Harness Agent Reliability Benchmark (MVP)"
 type: software
 version: 0.1.1-mvp
 date-released: 2026-12-15
-license: MIT
+license: Apache-2.0
 authors:
   - family-names: PerryLink
     given-names: ""
